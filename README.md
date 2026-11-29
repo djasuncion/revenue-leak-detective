@@ -4,6 +4,8 @@ Finds work a service firm did but may not have billed, with the source for each 
 
 **Status:** V1 built, not deployed. All data is invented. On its one hidden-set run it found 14 of 15 planted leaks with 1 false alarm. Details and limits are in [docs/REPORT.md](docs/REPORT.md).
 
+**Purpose:** personal practice in using AI and building apps with it. It is non-commercial and not for sale. It may be shown in a YouTube video.
+
 ## Problem
 Service firms miss billable extras, use old rates and forget price increases, and rarely check past invoices.
 

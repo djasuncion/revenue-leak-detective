@@ -13,3 +13,4 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Case-file demo site with sources, marks, replay and checks. End-to-end and axe tests.
 - Freeze and the first hidden-set run: 14 of 15 found, 1 false alarm.
 - Report.
+- Docs state the purpose: personal, non-commercial practice.

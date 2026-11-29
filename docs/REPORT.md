@@ -80,7 +80,7 @@ Testing in the browser also found a phone layout that overflowed and an opened f
 
 ## Blocked or skipped
 
-- **Vercel:** not connected, so there is no public URL. Its Hobby terms, read on 2026-11-29, limit it to personal or non-commercial use. Whether a portfolio demo qualifies is **not confirmed**. Those terms also allow AI training on Hobby content unless opted out.
+- **Vercel:** not connected, so there is no public URL. Its Hobby terms, read on 2026-11-29, limit it to personal or non-commercial use. Whether this project qualifies is **not confirmed**. It is personal, non-commercial practice that may be shown in a YouTube video. Those terms also allow AI training on Hobby content unless opted out.
 - **shadcn/ui:** setup failed twice (a missing module, then npm's script protection). The protection was left unchanged. The UI uses native elements and Tailwind.
 - **Permission check:** besides one command a reviewer had denied (it replaced it with checks limited to allowed paths), two commands of the builder were denied and not worked around. The first would have marked the spec approved from a go-ahead relayed by another session. The second would have listed running processes, to look for leftovers of a stopped task.
 - **One unexplained hang:** a chained check ran past 500 seconds and was stopped. A first end-to-end run afterward failed 3 tests in a way that matched an out-of-date build. Later clean runs passed. The cause was not established.
