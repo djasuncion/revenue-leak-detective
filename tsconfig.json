@@ -1,10 +1,10 @@
 {
   "compilerOptions": {
-    "target": "ES2023",
+    "target": "ES2024",
     "lib": [
       "dom",
       "dom.iterable",
-      "es2023"
+      "es2024", "esnext.collection"
     ],
     "module": "esnext",
     "moduleResolution": "bundler",

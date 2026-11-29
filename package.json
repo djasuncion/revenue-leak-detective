@@ -10,7 +10,7 @@
     "dev": "next dev -p 4108",
     "lint": "eslint . --max-warnings 0",
     "typecheck": "next typegen && tsc --noEmit",
-    "test": "vitest run",
+    "test": "vitest run --coverage",
     "build": "next build",
     "verify": "npm run lint && npm run typecheck && npm run test && npm run build",
     "score": "node scripts/score.ts"

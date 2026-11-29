@@ -13,3 +13,6 @@ One line each, newest last: `YYYY-MM-DD: decision. Why.`
 2026-11-29: Open questions: Vercel terms listed as unconfirmed; 2% amount error covers found leaks only; holdout hidden by process only.
 2026-11-29: shadcn init failed twice (missing module, then npm EALLOWSCRIPTS). npm's script protection left unchanged; components will be added by hand from shadcn patterns at the site step. TypeScript 5 and ESLint 9 chosen for Next.js 16 compatibility.
 2026-11-29: typecheck runs next typegen first, because next-env.d.ts is not committed.
+2026-11-29: Chat files may hold blank lines and # headings. The spec is silent and they carry no messages.
+2026-11-29: Duplicate time lines are judged on all billed time for the client, code and month, since chargeable time has that scope. A reviewer read the rule as matching lines only; with 15 h logged and lines of 10, 10 and 5 h that reading would miss a real duplicate.
+2026-11-29: Waiver month names need the year from the message or quoted date, after review.
