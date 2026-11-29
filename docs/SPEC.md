@@ -1,6 +1,6 @@
 # Spec: Revenue Leak Detective (V1)
 
-Status: Draft (awaiting owner approval)
+Status: Approved
 
 Based on [BRIEF.md](BRIEF.md). Owner choices on 2026-11-29: Next.js on Vercel, balanced pass marks, holdout from a separate Claude session, case-file style. Everything else here is a proposal that the owner accepts by approving this spec.
 
