@@ -2,7 +2,7 @@
 
 Finds work a service firm did but may not have billed, with the source for each item.
 
-**Status:** planning, nothing built yet.
+**Status:** V1 is being built. No results yet.
 
 ## Problem
 Service firms miss billable extras, use old rates and forget price increases, and rarely check past invoices.
@@ -14,7 +14,8 @@ Compare contracts, timesheets and invoices, then list possible missed billing wi
 
 | Part | Choice |
 |---|---|
-| All | Not chosen yet, decided in `docs/SPEC.md` |
+| App | Next.js static export, React, TypeScript, Tailwind |
+| Checks | Vitest, Playwright, ESLint |
 
 ## Versioning policy
 [Semantic Versioning](https://semver.org/), with changes in [CHANGELOG.md](CHANGELOG.md).

@@ -1,3 +1,15 @@
 # Decisions
 
 One line each, newest last: `YYYY-MM-DD: decision. Why.`
+
+2026-11-29: Next.js on Vercel. Owner's choice. Hobby terms permission for a portfolio is not confirmed; see SPEC Open question 1.
+2026-11-29: Pass marks 13 of 15 found, at most 2 false alarms, amount error at most 2%. Owner chose "Balanced".
+2026-11-29: A separate Claude session writes the holdout. Owner's choice, to keep the builder from its answers.
+2026-11-29: Case-file visual style. Owner's choice.
+2026-11-29: the owner approved docs/SPEC.md with the recommended options, by running the approval script themselves. For the final score only, once code and prompts are frozen, holdout input files may be sent to Claude once, never the expected answers, with no tuning afterward.
+2026-11-29: Build started after commit 77b9b0d. The coordinator session reported that the owner ran the approval script; git cannot show who ran it, so REPORT.md lists it for the owner to confirm.
+2026-11-29: Shared rules win over the spec on holdout authorship (fresh subagent in a worktree, checked by a second) and hosting (owner step after the build). SPEC text left as approved.
+2026-11-29: Holdout is merged unread in its own pull request after bootstrap, instead of the first pull request, so both can proceed in parallel.
+2026-11-29: Open questions: Vercel terms listed as unconfirmed; 2% amount error covers found leaks only; holdout hidden by process only.
+2026-11-29: shadcn init failed twice (missing module, then npm EALLOWSCRIPTS). npm's script protection left unchanged; components will be added by hand from shadcn patterns at the site step. TypeScript 5 and ESLint 9 chosen for Next.js 16 compatibility.
+2026-11-29: typecheck runs next typegen first, because next-env.d.ts is not committed.
