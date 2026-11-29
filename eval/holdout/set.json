@@ -1,0 +1,8 @@
+{
+  "setId": "holdout",
+  "agency": "Marrowfen Digital",
+  "demoData": true,
+  "quarterStart": "2026-07-01",
+  "quarterEnd": "2026-09-30",
+  "invoicesThrough": "2026-10-31"
+}

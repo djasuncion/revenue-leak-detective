@@ -1,0 +1,22 @@
+[
+  {
+    "clientId": "BRQ",
+    "name": "Briarquill Tea House"
+  },
+  {
+    "clientId": "OSK",
+    "name": "Oskerly Dental Group"
+  },
+  {
+    "clientId": "PLV",
+    "name": "Palvern Logistics"
+  },
+  {
+    "clientId": "TMN",
+    "name": "Tamnel Bay Resort"
+  },
+  {
+    "clientId": "VEY",
+    "name": "Veyrasol Learning"
+  }
+]

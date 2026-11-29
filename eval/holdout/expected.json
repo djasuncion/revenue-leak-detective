@@ -1,0 +1,187 @@
+{
+  "setId": "holdout",
+  "leaks": [
+    {
+      "id": "L01",
+      "kind": "over_retainer",
+      "direction": "under",
+      "key": "BRQ|2026-09|RET",
+      "amountCentavos": 462500,
+      "why": "44.5 hours used against 40 available, only 2 hours of overage billed"
+    },
+    {
+      "id": "L02",
+      "kind": "missed_increase",
+      "direction": "under",
+      "key": "BRQ|IL-1022",
+      "amountCentavos": 400000,
+      "why": "August retainer billed at the fee before the August increase"
+    },
+    {
+      "id": "L03",
+      "kind": "unbilled_hours",
+      "direction": "under",
+      "key": "BRQ|2026-08|DESIGN",
+      "amountCentavos": 866250,
+      "why": "22.25 billable hours logged, 17 billed"
+    },
+    {
+      "id": "L04",
+      "kind": "missed_increase",
+      "direction": "under",
+      "key": "OSK|IL-1026",
+      "amountCentavos": 573750,
+      "why": "Chat notice triggered the August DEV increase, but August was billed at the old rate"
+    },
+    {
+      "id": "L05",
+      "kind": "unbilled_hours",
+      "direction": "under",
+      "key": "OSK|2026-09|QA",
+      "amountCentavos": 750000,
+      "why": "33 hours logged, 30 chargeable under the cap, 24 billed"
+    },
+    {
+      "id": "L06",
+      "kind": "unbilled_extra",
+      "direction": "under",
+      "key": "OSK|X-OSK-01",
+      "amountCentavos": 1800000,
+      "why": "Approved in chat for PHP 38,000, only the first PHP 20,000 billed"
+    },
+    {
+      "id": "L07",
+      "kind": "missed_increase",
+      "direction": "under",
+      "key": "PLV|IL-1010",
+      "amountCentavos": 121000,
+      "why": "July overage billed at the rate before the 10% increase"
+    },
+    {
+      "id": "L08",
+      "kind": "over_retainer",
+      "direction": "under",
+      "key": "PLV|2026-09|RET",
+      "amountCentavos": 907500,
+      "why": "3.75 hours over the retainer with no rollover and no overage billed"
+    },
+    {
+      "id": "L09",
+      "kind": "duplicate_bill",
+      "direction": "over",
+      "key": "PLV|IL-1039",
+      "amountCentavos": 4800000,
+      "why": "August retainer billed a second time in September"
+    },
+    {
+      "id": "L10",
+      "kind": "wrong_rate",
+      "direction": "over",
+      "key": "PLV|IL-1048",
+      "amountCentavos": 148500,
+      "why": "September SEO billed at PHP 1,540 instead of PHP 1,450"
+    },
+    {
+      "id": "L11",
+      "kind": "wrong_rate",
+      "direction": "under",
+      "key": "TMN|IL-1014",
+      "amountCentavos": 165000,
+      "why": "July ADS billed at PHP 1,250 instead of PHP 1,350"
+    },
+    {
+      "id": "L12",
+      "kind": "duplicate_bill",
+      "direction": "over",
+      "key": "TMN|IL-1051",
+      "amountCentavos": 3600000,
+      "why": "August video time billed again on the September invoice"
+    },
+    {
+      "id": "L13",
+      "kind": "unbilled_extra",
+      "direction": "under",
+      "key": "TMN|X-TMN-01",
+      "amountCentavos": 1575000,
+      "why": "Approved in chat and delivered, never billed"
+    },
+    {
+      "id": "L14",
+      "kind": "wrong_rate",
+      "direction": "under",
+      "key": "VEY|IL-1017",
+      "amountCentavos": 45000,
+      "why": "July overage billed at PHP 1,800 instead of PHP 1,950"
+    },
+    {
+      "id": "L15",
+      "kind": "unbilled_hours",
+      "direction": "under",
+      "key": "VEY|2026-08|DESIGN",
+      "amountCentavos": 1531250,
+      "why": "8.75 billable hours logged, none billed"
+    }
+  ],
+  "traps": [
+    {
+      "id": "T01",
+      "key": "BRQ|2026-08|RET",
+      "looksLike": "over_retainer",
+      "why": "rollover: 6 unused July hours cover the August excess"
+    },
+    {
+      "id": "T02",
+      "key": "BRQ|X-BRQ-02",
+      "looksLike": "unbilled_extra",
+      "why": "extra approved, then cancelled in chat"
+    },
+    {
+      "id": "T03",
+      "key": "BRQ|X-BRQ-03",
+      "looksLike": "unbilled_extra",
+      "why": "included extra: an amendment puts the job inside the retainer"
+    },
+    {
+      "id": "T04",
+      "key": "OSK|2026-08|QA",
+      "looksLike": "unbilled_hours",
+      "why": "cap: 36.5 hours logged but only 30 chargeable, all billed"
+    },
+    {
+      "id": "T05",
+      "key": "OSK|IL-1046",
+      "looksLike": "missed_increase",
+      "why": "conditional increase without notice: the PM increase never took effect"
+    },
+    {
+      "id": "T06",
+      "key": "OSK|IL-1007",
+      "looksLike": "duplicate_bill",
+      "why": "legitimate split billing: two equal lines match 12 logged hours"
+    },
+    {
+      "id": "T07",
+      "key": "TMN|IL-1013",
+      "looksLike": "missed_increase",
+      "why": "waived increase: chat keeps the old DESIGN rate through July"
+    },
+    {
+      "id": "T08",
+      "key": "TMN|2026-09|VIDEO",
+      "looksLike": "unbilled_hours",
+      "why": "charge waiver: the agency agreed in chat to absorb the repeat filming"
+    },
+    {
+      "id": "T09",
+      "key": "PLV|IL-1021",
+      "looksLike": "duplicate_bill",
+      "why": "credited duplicate: reversed in full on the next invoice"
+    },
+    {
+      "id": "T10",
+      "key": "PLV|2026-09|ANALYTICS",
+      "looksLike": "unbilled_hours",
+      "why": "late invoice: September work billed in October"
+    }
+  ]
+}

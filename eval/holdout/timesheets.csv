@@ -1,0 +1,337 @@
+entryId,clientId,date,person,chargeCode,jobCode,hours,billable,description
+TS-0001,OSK,2026-07-01,Sabra Kelmond,QA,,4,yes,Test case writing
+TS-0002,OSK,2026-07-01,Bram Oduya,PM,,3.25,yes,Planning session
+TS-0003,PLV,2026-07-01,Ilse Marquand,RET,,2,yes,Monthly backup and review
+TS-0004,TMN,2026-07-01,Ilse Marquand,DESIGN,,4,yes,"Revisions, second round"
+TS-0005,OSK,2026-07-02,Sabra Kelmond,DEV,,3,yes,Reminder service
+TS-0006,OSK,2026-07-02,Nia Ferrant,QA,,3.25,yes,Regression test pass
+TS-0007,VEY,2026-07-02,Nia Ferrant,RET,,3,yes,"Page fixes, minor edits"
+TS-0008,OSK,2026-07-03,Teodor Valk,DEV,,2,yes,API endpoints
+TS-0009,PLV,2026-07-03,Ilse Marquand,RET,,2.75,yes,"Image replacement, home page"
+TS-0010,TMN,2026-07-03,Teodor Valk,VIDEO,,4,yes,Pool and beach filming
+TS-0011,VEY,2026-07-03,Ilse Marquand,RET,,5,yes,Newsletter build
+TS-0012,BRQ,2026-07-06,Ilse Marquand,DESIGN,,0.25,yes,Infographic drawing
+TS-0013,PLV,2026-07-06,Teodor Valk,RET,,2,yes,"Page fixes, minor edits"
+TS-0014,PLV,2026-07-06,Sabra Kelmond,SEO,,2.25,yes,"Depot page titles, metadata"
+TS-0015,PLV,2026-07-06,Sabra Kelmond,ANALYTICS,,2.5,yes,Dashboard update
+TS-0016,TMN,2026-07-06,Nia Ferrant,ADS,,3,yes,Audience review
+TS-0017,BRQ,2026-07-07,Ilse Marquand,RET,,4,yes,Monthly backup and review
+TS-0018,BRQ,2026-07-07,Nia Ferrant,RET,,1.75,yes,Support requests
+TS-0019,BRQ,2026-07-07,Nia Ferrant,DESIGN,,3.25,yes,Layout drafts
+TS-0020,OSK,2026-07-07,Teodor Valk,DEV,,3.25,yes,API endpoints
+TS-0021,OSK,2026-07-07,Sabra Kelmond,QA,,2.25,yes,Regression test pass
+TS-0022,PLV,2026-07-07,Sabra Kelmond,SEO,,0.5,yes,Keyword review
+TS-0023,TMN,2026-07-07,Teodor Valk,VIDEO,,1,yes,Pool and beach filming
+TS-0024,VEY,2026-07-07,Ilse Marquand,RET,,3.25,yes,Newsletter build
+TS-0025,VEY,2026-07-07,Nia Ferrant,DESIGN,,2.75,yes,Layout drafts
+TS-0026,BRQ,2026-07-08,Ilse Marquand,RET,,4,yes,"Image replacement, home page"
+TS-0027,BRQ,2026-07-08,Teodor Valk,RET,,3,yes,Content upload and checks
+TS-0028,OSK,2026-07-08,Sabra Kelmond,DEV,,2.25,yes,Booking form rewrite
+TS-0029,OSK,2026-07-08,Sabra Kelmond,QA,,5,yes,Release checks
+TS-0030,PLV,2026-07-08,Ilse Marquand,RET,,4,yes,Support requests
+TS-0031,OSK,2026-07-09,Sabra Kelmond,DEV,,2.75,yes,Code review changes
+TS-0032,OSK,2026-07-09,Teodor Valk,DEV,,1,yes,"Bug fixes, booking calendar"
+TS-0033,PLV,2026-07-09,Teodor Valk,RET,,2.75,yes,Newsletter build
+TS-0034,TMN,2026-07-09,Ilse Marquand,DESIGN,,4,yes,"Revisions, second round"
+TS-0035,VEY,2026-07-09,Nia Ferrant,DESIGN,,4.75,yes,Poster artwork
+TS-0036,TMN,2026-07-10,Bram Oduya,ADS,,1,no,Team meeting
+TS-0037,BRQ,2026-07-10,Ilse Marquand,RET,,5,yes,"Image replacement, home page"
+TS-0038,OSK,2026-07-10,Teodor Valk,DEV,,2,yes,Code review changes
+TS-0039,PLV,2026-07-10,Sabra Kelmond,SEO,,3.5,yes,"Depot page titles, metadata"
+TS-0040,PLV,2026-07-10,Sabra Kelmond,SEO,,2.5,yes,Search report
+TS-0041,VEY,2026-07-10,Nia Ferrant,RET,,2,yes,Weekly site updates
+TS-0042,VEY,2026-07-10,Ilse Marquand,DESIGN,,3,yes,Icon set
+TS-0043,BRQ,2026-07-13,Nia Ferrant,,X-BRQ-01,6,yes,Booklet grid and cover
+TS-0044,OSK,2026-07-13,Sabra Kelmond,QA,,3.5,yes,"Booking flow tests, mobile"
+TS-0045,TMN,2026-07-13,Ilse Marquand,DESIGN,,4,yes,Icon set
+TS-0046,VEY,2026-07-13,Teodor Valk,RET,,2.25,yes,"Page fixes, minor edits"
+TS-0047,VEY,2026-07-13,Bram Oduya,INSTRUCT,,2.5,yes,Storyboard
+TS-0048,VEY,2026-07-14,Teodor Valk,RET,,2.5,yes,"Image replacement, home page"
+TS-0049,VEY,2026-07-14,Ilse Marquand,INSTRUCT,,3.5,yes,Lesson scripting
+TS-0050,TMN,2026-07-15,Ilse Marquand,DESIGN,,2.75,yes,Layout drafts
+TS-0051,VEY,2026-07-15,Ilse Marquand,RET,,3.5,yes,Content upload and checks
+TS-0052,BRQ,2026-07-16,Ilse Marquand,,X-BRQ-02,1.5,yes,Card sketches
+TS-0053,OSK,2026-07-16,Sabra Kelmond,DEV,,3,yes,"Bug fixes, booking calendar"
+TS-0054,OSK,2026-07-16,Teodor Valk,DEV,,4,yes,API endpoints
+TS-0055,OSK,2026-07-16,Teodor Valk,DEV,,3.25,yes,Reminder service
+TS-0056,OSK,2026-07-16,Sabra Kelmond,QA,,3,yes,Regression test pass
+TS-0057,PLV,2026-07-16,Ilse Marquand,RET,,5,yes,"Page fixes, minor edits"
+TS-0058,PLV,2026-07-16,Nia Ferrant,SEO,,2.5,yes,Link audit
+TS-0059,TMN,2026-07-16,Nia Ferrant,ADS,,2.5,yes,Bid adjustments
+TS-0060,OSK,2026-07-17,Sabra Kelmond,DEV,,3.5,yes,Reminder service
+TS-0061,PLV,2026-07-17,Nia Ferrant,RET,,3.25,yes,Content upload and checks
+TS-0062,PLV,2026-07-17,Nia Ferrant,RET,,3.25,yes,Weekly site updates
+TS-0063,BRQ,2026-07-20,Nia Ferrant,DESIGN,,5,yes,Layout drafts
+TS-0064,OSK,2026-07-20,Sabra Kelmond,DEV,,3.25,yes,Reminder service
+TS-0065,OSK,2026-07-21,Sabra Kelmond,,X-OSK-01,6.5,yes,Patient list mapping
+TS-0066,VEY,2026-07-21,Teodor Valk,RET,,3.5,yes,"Image replacement, home page"
+TS-0067,TMN,2026-07-22,Ilse Marquand,,X-TMN-01,5.25,yes,Welcome folder covers
+TS-0068,VEY,2026-07-22,Nia Ferrant,,X-VEY-01,5.5,yes,Certificate template
+TS-0069,BRQ,2026-07-22,Bram Oduya,COPY,,2.25,yes,Campaign text
+TS-0070,OSK,2026-07-22,Sabra Kelmond,QA,,2,yes,Test case writing
+TS-0071,OSK,2026-07-22,Sabra Kelmond,QA,,2.5,yes,Test case writing
+TS-0072,PLV,2026-07-22,Teodor Valk,RET,,4.5,yes,Content upload and checks
+TS-0073,PLV,2026-07-22,Sabra Kelmond,ANALYTICS,,1.75,yes,Dashboard update
+TS-0074,TMN,2026-07-22,Teodor Valk,VIDEO,,3.5,yes,Pool and beach filming
+TS-0075,VEY,2026-07-22,Nia Ferrant,RET,,0.25,yes,Weekly site updates
+TS-0076,OSK,2026-07-23,Sabra Kelmond,,X-OSK-01,5,yes,"Patient list import, phase one"
+TS-0077,BRQ,2026-07-23,Nia Ferrant,RET,,5,yes,Newsletter build
+TS-0078,OSK,2026-07-23,Bram Oduya,PM,,3.25,yes,"Sprint review, notes"
+TS-0079,TMN,2026-07-23,Ilse Marquand,DESIGN,,2.75,yes,Icon set
+TS-0080,VEY,2026-07-23,Bram Oduya,INSTRUCT,,3.25,yes,Storyboard
+TS-0081,VEY,2026-07-23,Ilse Marquand,INSTRUCT,,5,yes,Lesson scripting
+TS-0082,VEY,2026-07-23,Bram Oduya,INSTRUCT,,1.25,yes,Storyboard
+TS-0083,BRQ,2026-07-24,Nia Ferrant,DESIGN,,3.25,yes,Layout drafts
+TS-0084,OSK,2026-07-24,Bram Oduya,PM,,2.5,yes,Planning session
+TS-0085,VEY,2026-07-24,Ilse Marquand,RET,,2,yes,Content upload and checks
+TS-0086,VEY,2026-07-24,Bram Oduya,INSTRUCT,,2.25,yes,Module outline
+TS-0087,BRQ,2026-07-27,Ilse Marquand,RET,,2.25,yes,"Image replacement, home page"
+TS-0088,BRQ,2026-07-27,Nia Ferrant,RET,,2.75,yes,"Page fixes, minor edits"
+TS-0089,BRQ,2026-07-27,Ilse Marquand,COPY,,4.25,yes,"Blog draft, edits"
+TS-0090,OSK,2026-07-27,Teodor Valk,DEV,,2.5,yes,"Bug fixes, booking calendar"
+TS-0091,BRQ,2026-07-28,Nia Ferrant,,X-BRQ-01,5.5,yes,"Booklet pages, first half"
+TS-0092,PLV,2026-07-28,Sabra Kelmond,ANALYTICS,,3.25,yes,"Data import, checks"
+TS-0093,TMN,2026-07-28,Nia Ferrant,DESIGN,,1.5,yes,Poster artwork
+TS-0094,TMN,2026-07-28,Bram Oduya,ADS,,3,yes,"Ad copy variants, testing"
+TS-0095,TMN,2026-07-28,Teodor Valk,VIDEO,,4,yes,"Editing, first cut"
+TS-0096,VEY,2026-07-28,Teodor Valk,RET,,3.25,yes,"Page fixes, minor edits"
+TS-0097,VEY,2026-07-28,Bram Oduya,INSTRUCT,,2.5,yes,Storyboard
+TS-0098,BRQ,2026-07-29,Teodor Valk,RET,,2.25,yes,Monthly backup and review
+TS-0099,BRQ,2026-07-29,Ilse Marquand,COPY,,2.5,yes,Product descriptions
+TS-0100,OSK,2026-07-29,Nia Ferrant,QA,,2.5,yes,Release checks
+TS-0101,OSK,2026-07-29,Bram Oduya,PM,,3,yes,"Sprint review, notes"
+TS-0102,TMN,2026-07-29,Nia Ferrant,ADS,,4,yes,"Ad copy variants, testing"
+TS-0103,TMN,2026-07-29,Bram Oduya,ADS,,2,yes,Campaign setup
+TS-0104,VEY,2026-07-29,Ilse Marquand,RET,,2.5,yes,Newsletter build
+TS-0105,BRQ,2026-07-30,Teodor Valk,,X-BRQ-03,5,yes,Store locator page
+TS-0106,BRQ,2026-07-30,Nia Ferrant,DESIGN,,4,yes,Infographic drawing
+TS-0107,BRQ,2026-07-30,Ilse Marquand,DESIGN,,2.75,yes,Icon set
+TS-0108,OSK,2026-07-30,Sabra Kelmond,DEV,,3.5,yes,API endpoints
+TS-0109,TMN,2026-07-30,Ilse Marquand,DESIGN,,2,yes,Icon set
+TS-0110,BRQ,2026-07-31,Bram Oduya,COPY,,0.75,no,Internal handover
+TS-0111,BRQ,2026-07-31,Teodor Valk,RET,,4,yes,Content upload and checks
+TS-0112,OSK,2026-07-31,Teodor Valk,DEV,,2.25,yes,API endpoints
+TS-0113,PLV,2026-07-31,Sabra Kelmond,SEO,,3.25,yes,Link audit
+TS-0114,TMN,2026-07-31,Nia Ferrant,ADS,,2,yes,Campaign setup
+TS-0115,VEY,2026-07-31,Bram Oduya,INSTRUCT,,2.25,yes,Storyboard
+TS-0116,OSK,2026-08-03,Teodor Valk,DEV,,1.5,no,Internal code walkthrough
+TS-0117,BRQ,2026-08-03,Nia Ferrant,DESIGN,,2.5,yes,Infographic drawing
+TS-0118,BRQ,2026-08-03,Ilse Marquand,DESIGN,,2.5,yes,Infographic drawing
+TS-0119,PLV,2026-08-03,Nia Ferrant,RET,,3,yes,"Image replacement, home page"
+TS-0120,PLV,2026-08-03,Sabra Kelmond,ANALYTICS,,3.25,yes,Weekly report
+TS-0121,PLV,2026-08-03,Sabra Kelmond,ANALYTICS,,0.5,yes,Weekly report
+TS-0122,TMN,2026-08-03,Bram Oduya,ADS,,4,yes,Audience review
+TS-0123,VEY,2026-08-03,Ilse Marquand,RET,,3,yes,Newsletter build
+TS-0124,VEY,2026-08-03,Teodor Valk,RET,,5,yes,Support requests
+TS-0125,BRQ,2026-08-04,Ilse Marquand,RET,,5,yes,Monthly backup and review
+TS-0126,OSK,2026-08-04,Teodor Valk,DEV,,2.25,yes,"Bug fixes, booking calendar"
+TS-0127,OSK,2026-08-04,Sabra Kelmond,QA,,3,yes,Reminder testing
+TS-0128,PLV,2026-08-04,Sabra Kelmond,SEO,,2.5,yes,Keyword review
+TS-0129,TMN,2026-08-05,Ilse Marquand,,X-TMN-01,4,yes,Welcome folder final
+TS-0130,BRQ,2026-08-05,Teodor Valk,RET,,4,yes,"Image replacement, home page"
+TS-0131,BRQ,2026-08-05,Nia Ferrant,RET,,3.75,yes,Monthly backup and review
+TS-0132,OSK,2026-08-05,Sabra Kelmond,DEV,,3.25,yes,"Bug fixes, booking calendar"
+TS-0133,OSK,2026-08-05,Sabra Kelmond,QA,,2.25,yes,Regression test pass
+TS-0134,OSK,2026-08-05,Bram Oduya,PM,,5,yes,Release coordination
+TS-0135,PLV,2026-08-05,Teodor Valk,RET,,3,yes,Support requests
+TS-0136,TMN,2026-08-05,Ilse Marquand,DESIGN,,3.25,yes,Layout drafts
+TS-0137,VEY,2026-08-06,Nia Ferrant,DESIGN,,1.5,no,Redoing our own export error
+TS-0138,BRQ,2026-08-06,Nia Ferrant,RET,,2,yes,Monthly backup and review
+TS-0139,BRQ,2026-08-06,Teodor Valk,RET,,3,yes,Newsletter build
+TS-0140,OSK,2026-08-06,Teodor Valk,DEV,,3.25,yes,Code review changes
+TS-0141,OSK,2026-08-06,Nia Ferrant,QA,,3.5,yes,Release checks
+TS-0142,OSK,2026-08-06,Bram Oduya,PM,,3.5,yes,"Sprint review, notes"
+TS-0143,TMN,2026-08-06,Bram Oduya,ADS,,3.25,yes,Bid adjustments
+TS-0144,BRQ,2026-08-07,Ilse Marquand,DESIGN,,3.25,yes,Layout drafts
+TS-0145,OSK,2026-08-07,Nia Ferrant,QA,,3.25,yes,"Booking flow tests, mobile"
+TS-0146,VEY,2026-08-07,Ilse Marquand,RET,,4,yes,Weekly site updates
+TS-0147,PLV,2026-08-10,Ilse Marquand,RET,,3.5,yes,Support requests
+TS-0148,PLV,2026-08-10,Sabra Kelmond,SEO,,3,yes,Search report
+TS-0149,VEY,2026-08-10,Bram Oduya,INSTRUCT,,2.75,yes,Lesson scripting
+TS-0150,VEY,2026-08-10,Ilse Marquand,INSTRUCT,,3,yes,Lesson scripting
+TS-0151,BRQ,2026-08-11,Nia Ferrant,,X-BRQ-01,4,yes,Booklet final files
+TS-0152,BRQ,2026-08-11,Ilse Marquand,COPY,,1.5,yes,Campaign text
+TS-0153,OSK,2026-08-11,Sabra Kelmond,DEV,,3.5,yes,Booking form rewrite
+TS-0154,OSK,2026-08-11,Sabra Kelmond,DEV,,4,yes,API endpoints
+TS-0155,OSK,2026-08-11,Sabra Kelmond,QA,,0.25,yes,Release checks
+TS-0156,TMN,2026-08-11,Ilse Marquand,DESIGN,,5,yes,Layout drafts
+TS-0157,PLV,2026-08-12,Nia Ferrant,,X-PLV-01,6,yes,Rate sheet layout
+TS-0158,VEY,2026-08-12,Ilse Marquand,INSTRUCT,,2.5,yes,Module outline
+TS-0159,OSK,2026-08-13,Teodor Valk,DEV,,2,yes,Booking form rewrite
+TS-0160,PLV,2026-08-13,Sabra Kelmond,SEO,,3.5,yes,"Depot page titles, metadata"
+TS-0161,TMN,2026-08-13,Nia Ferrant,ADS,,2.75,yes,"Ad copy variants, testing"
+TS-0162,VEY,2026-08-13,Ilse Marquand,DESIGN,,4,yes,Layout drafts
+TS-0163,OSK,2026-08-14,Teodor Valk,DEV,,3,yes,Code review changes
+TS-0164,OSK,2026-08-14,Sabra Kelmond,QA,,5,yes,Reminder testing
+TS-0165,PLV,2026-08-14,Nia Ferrant,RET,,2,yes,Content upload and checks
+TS-0166,TMN,2026-08-14,Nia Ferrant,DESIGN,,4,yes,Icon set
+TS-0167,TMN,2026-08-14,Teodor Valk,VIDEO,,2.25,yes,Color and sound
+TS-0168,VEY,2026-08-14,Ilse Marquand,INSTRUCT,,3.5,yes,Storyboard
+TS-0169,VEY,2026-08-14,Ilse Marquand,DESIGN,,2,yes,Poster artwork
+TS-0170,VEY,2026-08-14,Ilse Marquand,DESIGN,,2.25,yes,Icon set
+TS-0171,BRQ,2026-08-17,Ilse Marquand,RET,,5,yes,"Image replacement, home page"
+TS-0172,OSK,2026-08-17,Sabra Kelmond,DEV,,4,yes,API endpoints
+TS-0173,TMN,2026-08-17,Teodor Valk,VIDEO,,2.5,yes,Color and sound
+TS-0174,VEY,2026-08-17,Ilse Marquand,INSTRUCT,,2.25,yes,Lesson scripting
+TS-0175,BRQ,2026-08-18,Nia Ferrant,RET,,3.25,yes,"Page fixes, minor edits"
+TS-0176,OSK,2026-08-18,Teodor Valk,DEV,,3.25,yes,Booking form rewrite
+TS-0177,OSK,2026-08-18,Teodor Valk,DEV,,1,yes,API endpoints
+TS-0178,TMN,2026-08-18,Ilse Marquand,DESIGN,,2,yes,Icon set
+TS-0179,TMN,2026-08-18,Bram Oduya,ADS,,1.5,yes,Bid adjustments
+TS-0180,BRQ,2026-08-19,Nia Ferrant,DESIGN,,2.5,yes,Poster artwork
+TS-0181,BRQ,2026-08-19,Nia Ferrant,DESIGN,,2.25,yes,Infographic drawing
+TS-0182,PLV,2026-08-20,Sabra Kelmond,SEO,,2,no,"Training, new search tool"
+TS-0183,BRQ,2026-08-20,Nia Ferrant,RET,,4,yes,Weekly site updates
+TS-0184,BRQ,2026-08-20,Ilse Marquand,COPY,,5,yes,"Blog draft, edits"
+TS-0185,OSK,2026-08-20,Sabra Kelmond,DEV,,2.5,yes,Code review changes
+TS-0186,TMN,2026-08-20,Ilse Marquand,DESIGN,,3,yes,Poster artwork
+TS-0187,TMN,2026-08-20,Teodor Valk,VIDEO,,4,yes,Color and sound
+TS-0188,TMN,2026-08-20,Teodor Valk,VIDEO,,2.5,yes,Final export
+TS-0189,VEY,2026-08-20,Nia Ferrant,RET,,3.5,yes,Content upload and checks
+TS-0190,BRQ,2026-08-21,Teodor Valk,RET,,5,yes,Support requests
+TS-0191,BRQ,2026-08-21,Ilse Marquand,COPY,,5,yes,Product descriptions
+TS-0192,OSK,2026-08-21,Sabra Kelmond,QA,,3.25,yes,Reminder testing
+TS-0193,OSK,2026-08-21,Nia Ferrant,QA,,2.25,yes,Release checks
+TS-0194,PLV,2026-08-21,Nia Ferrant,RET,,3.25,yes,"Page fixes, minor edits"
+TS-0195,PLV,2026-08-21,Nia Ferrant,RET,,2.25,yes,Content upload and checks
+TS-0196,VEY,2026-08-21,Ilse Marquand,RET,,1.5,yes,Newsletter build
+TS-0197,OSK,2026-08-24,Nia Ferrant,QA,,3.5,yes,"Booking flow tests, mobile"
+TS-0198,OSK,2026-08-24,Nia Ferrant,QA,,4,yes,"Booking flow tests, mobile"
+TS-0199,TMN,2026-08-24,Ilse Marquand,DESIGN,,2.25,yes,"Revisions, second round"
+TS-0200,VEY,2026-08-24,Bram Oduya,INSTRUCT,,3,yes,Lesson scripting
+TS-0201,TMN,2026-08-25,Nia Ferrant,,X-TMN-02,4.5,yes,Spa menu
+TS-0202,BRQ,2026-08-25,Nia Ferrant,RET,,2.5,yes,Monthly backup and review
+TS-0203,OSK,2026-08-25,Sabra Kelmond,DEV,,2.25,yes,Booking form rewrite
+TS-0204,TMN,2026-08-25,Teodor Valk,VIDEO,,1.75,yes,Color and sound
+TS-0205,VEY,2026-08-25,Teodor Valk,RET,,4,yes,Newsletter build
+TS-0206,VEY,2026-08-25,Ilse Marquand,INSTRUCT,,5,yes,Module outline
+TS-0207,PLV,2026-08-26,Nia Ferrant,,X-PLV-01,3.75,yes,Rate sheet final
+TS-0208,OSK,2026-08-26,Sabra Kelmond,QA,,4,yes,Regression test pass
+TS-0209,OSK,2026-08-26,Sabra Kelmond,QA,,2.25,yes,Reminder testing
+TS-0210,OSK,2026-08-26,Bram Oduya,PM,,1,yes,"Sprint review, notes"
+TS-0211,PLV,2026-08-26,Nia Ferrant,SEO,,1,yes,Link audit
+TS-0212,TMN,2026-08-26,Nia Ferrant,ADS,,2.75,yes,Campaign setup
+TS-0213,TMN,2026-08-26,Teodor Valk,VIDEO,,5,yes,Final export
+TS-0214,BRQ,2026-08-27,Teodor Valk,RET,,3.5,yes,"Image replacement, home page"
+TS-0215,BRQ,2026-08-27,Ilse Marquand,DESIGN,,3.5,yes,Infographic drawing
+TS-0216,BRQ,2026-08-27,Nia Ferrant,DESIGN,,2.25,yes,"Revisions, second round"
+TS-0217,PLV,2026-08-27,Nia Ferrant,RET,,2.25,yes,Weekly site updates
+TS-0218,PLV,2026-08-27,Sabra Kelmond,ANALYTICS,,2.5,yes,"Data import, checks"
+TS-0219,BRQ,2026-08-28,Ilse Marquand,RET,,3,yes,Weekly site updates
+TS-0220,BRQ,2026-08-28,Nia Ferrant,RET,,2,yes,Content upload and checks
+TS-0221,OSK,2026-08-28,Sabra Kelmond,DEV,,4,yes,Reminder service
+TS-0222,PLV,2026-08-28,Teodor Valk,RET,,1,yes,Weekly site updates
+TS-0223,VEY,2026-08-28,Nia Ferrant,RET,,4,yes,Weekly site updates
+TS-0224,VEY,2026-08-28,Nia Ferrant,DESIGN,,0.5,yes,"Revisions, second round"
+TS-0225,BRQ,2026-08-31,Nia Ferrant,DESIGN,,3.5,yes,Layout drafts
+TS-0226,VEY,2026-08-31,Ilse Marquand,RET,,5,yes,"Image replacement, home page"
+TS-0227,VEY,2026-08-31,Ilse Marquand,INSTRUCT,,2,yes,Lesson scripting
+TS-0228,BRQ,2026-09-01,Bram Oduya,COPY,,2.5,yes,"Blog draft, edits"
+TS-0229,OSK,2026-09-01,Sabra Kelmond,DEV,,3.75,yes,API endpoints
+TS-0230,OSK,2026-09-01,Bram Oduya,PM,,4,yes,Planning session
+TS-0231,VEY,2026-09-01,Teodor Valk,RET,,3.5,yes,"Image replacement, home page"
+TS-0232,VEY,2026-09-01,Ilse Marquand,INSTRUCT,,3,yes,Storyboard
+TS-0233,BRQ,2026-09-02,Nia Ferrant,DESIGN,,3.75,yes,"Revisions, second round"
+TS-0234,PLV,2026-09-02,Nia Ferrant,SEO,,3.25,yes,Search report
+TS-0235,OSK,2026-09-03,Sabra Kelmond,,X-OSK-01,7,yes,"Patient list import, phase two"
+TS-0236,BRQ,2026-09-03,Teodor Valk,RET,,2,yes,Monthly backup and review
+TS-0237,OSK,2026-09-03,Bram Oduya,PM,,2.25,yes,Release coordination
+TS-0238,VEY,2026-09-03,Nia Ferrant,DESIGN,,3.25,yes,"Revisions, second round"
+TS-0239,TMN,2026-09-04,Ilse Marquand,DESIGN,,5,yes,Layout drafts
+TS-0240,VEY,2026-09-04,Teodor Valk,RET,,2,yes,Weekly site updates
+TS-0241,VEY,2026-09-04,Bram Oduya,INSTRUCT,,4,yes,"Quiz writing, review"
+TS-0242,BRQ,2026-09-07,Ilse Marquand,DESIGN,,3.25,yes,Poster artwork
+TS-0243,OSK,2026-09-07,Nia Ferrant,QA,,2,yes,Reminder testing
+TS-0244,PLV,2026-09-07,Nia Ferrant,RET,,3,yes,Monthly backup and review
+TS-0245,PLV,2026-09-07,Sabra Kelmond,ANALYTICS,,2.25,yes,Weekly report
+TS-0246,TMN,2026-09-07,Nia Ferrant,DESIGN,,0.5,yes,Icon set
+TS-0247,VEY,2026-09-07,Nia Ferrant,RET,,2.5,yes,Support requests
+TS-0248,BRQ,2026-09-08,Nia Ferrant,RET,,2.75,yes,Monthly backup and review
+TS-0249,BRQ,2026-09-08,Teodor Valk,RET,,3.5,yes,Support requests
+TS-0250,OSK,2026-09-08,Sabra Kelmond,DEV,,4,yes,Reminder service
+TS-0251,TMN,2026-09-08,Teodor Valk,VIDEO,,3.25,yes,Final export
+TS-0252,VEY,2026-09-08,Nia Ferrant,RET,,2.25,yes,Monthly backup and review
+TS-0253,VEY,2026-09-08,Bram Oduya,INSTRUCT,,3,yes,Module outline
+TS-0254,VEY,2026-09-08,Bram Oduya,INSTRUCT,,2.25,yes,"Quiz writing, review"
+TS-0255,BRQ,2026-09-09,Ilse Marquand,RET,,4,yes,Monthly backup and review
+TS-0256,BRQ,2026-09-09,Ilse Marquand,RET,,3.5,yes,"Image replacement, home page"
+TS-0257,BRQ,2026-09-09,Nia Ferrant,RET,,3.5,yes,Content upload and checks
+TS-0258,OSK,2026-09-09,Sabra Kelmond,QA,,2.5,yes,Regression test pass
+TS-0259,OSK,2026-09-09,Bram Oduya,PM,,1.75,yes,Release coordination
+TS-0260,TMN,2026-09-09,Teodor Valk,VIDEO,,1.75,yes,Pool and beach filming
+TS-0261,BRQ,2026-09-10,Ilse Marquand,COPY,,5,yes,Campaign text
+TS-0262,BRQ,2026-09-10,Ilse Marquand,COPY,,0.75,yes,Campaign text
+TS-0263,OSK,2026-09-10,Teodor Valk,DEV,,2,yes,Code review changes
+TS-0264,OSK,2026-09-10,Sabra Kelmond,QA,,2.75,yes,Test case writing
+TS-0265,PLV,2026-09-10,Teodor Valk,RET,,2.25,yes,"Image replacement, home page"
+TS-0266,PLV,2026-09-10,Nia Ferrant,RET,,4,yes,Weekly site updates
+TS-0267,PLV,2026-09-10,Sabra Kelmond,ANALYTICS,,2.25,yes,Dashboard update
+TS-0268,TMN,2026-09-10,Nia Ferrant,DESIGN,,2.75,yes,Infographic drawing
+TS-0269,VEY,2026-09-11,Teodor Valk,RET,,5,yes,Weekly site updates
+TS-0270,VEY,2026-09-11,Ilse Marquand,INSTRUCT,,5,yes,Storyboard
+TS-0271,BRQ,2026-09-14,Ilse Marquand,RET,,1.25,no,Fixing our own broken link
+TS-0272,OSK,2026-09-14,Sabra Kelmond,QA,,2.25,yes,Regression test pass
+TS-0273,TMN,2026-09-14,Bram Oduya,ADS,,2.5,yes,Bid adjustments
+TS-0274,VEY,2026-09-14,Nia Ferrant,RET,,2,yes,"Page fixes, minor edits"
+TS-0275,BRQ,2026-09-15,Nia Ferrant,RET,,2.25,yes,Weekly site updates
+TS-0276,BRQ,2026-09-15,Nia Ferrant,DESIGN,,2.75,yes,"Revisions, second round"
+TS-0277,OSK,2026-09-15,Teodor Valk,DEV,,2.75,yes,Code review changes
+TS-0278,OSK,2026-09-15,Sabra Kelmond,QA,,2.5,yes,Release checks
+TS-0279,PLV,2026-09-15,Sabra Kelmond,ANALYTICS,,3.25,yes,Weekly report
+TS-0280,VEY,2026-09-15,Ilse Marquand,INSTRUCT,,2.25,yes,Storyboard
+TS-0281,VEY,2026-09-15,Ilse Marquand,INSTRUCT,,0.75,yes,Module outline
+TS-0282,VEY,2026-09-16,Teodor Valk,INSTRUCT,,0.75,no,Correcting our quiz error
+TS-0283,BRQ,2026-09-16,Ilse Marquand,RET,,2.5,yes,"Page fixes, minor edits"
+TS-0284,OSK,2026-09-16,Teodor Valk,DEV,,3.25,yes,Code review changes
+TS-0285,TMN,2026-09-16,Nia Ferrant,ADS,,2.5,yes,Audience review
+TS-0286,VEY,2026-09-16,Bram Oduya,INSTRUCT,,2.5,yes,Module outline
+TS-0287,VEY,2026-09-16,Nia Ferrant,DESIGN,,1.25,yes,Infographic drawing
+TS-0288,OSK,2026-09-17,Bram Oduya,PM,,0.5,no,Internal timesheet review
+TS-0289,BRQ,2026-09-17,Ilse Marquand,RET,,2.5,yes,Newsletter build
+TS-0290,OSK,2026-09-17,Sabra Kelmond,QA,,3.5,yes,Release checks
+TS-0291,PLV,2026-09-17,Nia Ferrant,SEO,,5,yes,Keyword review
+TS-0292,TMN,2026-09-17,Bram Oduya,ADS,,3.25,yes,Campaign setup
+TS-0293,VEY,2026-09-17,Ilse Marquand,RET,,4,yes,"Page fixes, minor edits"
+TS-0294,OSK,2026-09-18,Nia Ferrant,QA,,3,yes,Regression test pass
+TS-0295,OSK,2026-09-18,Sabra Kelmond,QA,,4,yes,Release checks
+TS-0296,TMN,2026-09-18,Ilse Marquand,DESIGN,,5,yes,Infographic drawing
+TS-0297,TMN,2026-09-18,Teodor Valk,VIDEO,,2.25,yes,Pool and beach filming
+TS-0298,BRQ,2026-09-21,Ilse Marquand,RET,,2,yes,Support requests
+TS-0299,OSK,2026-09-21,Teodor Valk,DEV,,4,yes,Reminder service
+TS-0300,OSK,2026-09-21,Nia Ferrant,QA,,2,yes,Test case writing
+TS-0301,PLV,2026-09-21,Nia Ferrant,SEO,,3.5,yes,Link audit
+TS-0302,BRQ,2026-09-22,Nia Ferrant,DESIGN,,2.25,yes,Icon set
+TS-0303,PLV,2026-09-22,Ilse Marquand,RET,,3.25,yes,"Page fixes, minor edits"
+TS-0304,BRQ,2026-09-23,Nia Ferrant,RET,,2.5,yes,Content upload and checks
+TS-0305,BRQ,2026-09-23,Ilse Marquand,RET,,2,yes,Content upload and checks
+TS-0306,PLV,2026-09-23,Ilse Marquand,RET,,4,yes,Support requests
+TS-0307,VEY,2026-09-23,Nia Ferrant,RET,,2.5,yes,Weekly site updates
+TS-0308,BRQ,2026-09-24,Ilse Marquand,RET,,3.5,yes,"Image replacement, home page"
+TS-0309,BRQ,2026-09-24,Nia Ferrant,RET,,3,yes,Support requests
+TS-0310,OSK,2026-09-24,Teodor Valk,DEV,,5,yes,Code review changes
+TS-0311,PLV,2026-09-24,Nia Ferrant,SEO,,4,yes,Search report
+TS-0312,OSK,2026-09-25,Teodor Valk,DEV,,3.25,yes,Code review changes
+TS-0313,OSK,2026-09-25,Sabra Kelmond,DEV,,5,yes,Code review changes
+TS-0314,OSK,2026-09-25,Nia Ferrant,QA,,5,yes,Release checks
+TS-0315,PLV,2026-09-25,Nia Ferrant,RET,,0.75,yes,Support requests
+TS-0316,TMN,2026-09-25,Teodor Valk,VIDEO,,2.25,yes,Color and sound
+TS-0317,VEY,2026-09-25,Ilse Marquand,INSTRUCT,,2,yes,Lesson scripting
+TS-0318,VEY,2026-09-25,Bram Oduya,INSTRUCT,,2.5,yes,"Quiz writing, review"
+TS-0319,VEY,2026-09-25,Nia Ferrant,DESIGN,,2,yes,Icon set
+TS-0320,BRQ,2026-09-28,Ilse Marquand,RET,,5,yes,Support requests
+TS-0321,PLV,2026-09-28,Nia Ferrant,RET,,2,yes,Monthly backup and review
+TS-0322,PLV,2026-09-28,Nia Ferrant,SEO,,0.75,yes,Search report
+TS-0323,PLV,2026-09-28,Sabra Kelmond,ANALYTICS,,3.25,yes,Weekly report
+TS-0324,TMN,2026-09-28,Ilse Marquand,DESIGN,,2,yes,Layout drafts
+TS-0325,TMN,2026-09-28,Bram Oduya,ADS,,3.5,yes,Bid adjustments
+TS-0326,TMN,2026-09-28,Nia Ferrant,ADS,,4,yes,Bid adjustments
+TS-0327,OSK,2026-09-29,Teodor Valk,DEV,,5,yes,API endpoints
+TS-0328,OSK,2026-09-29,Nia Ferrant,QA,,3.5,yes,Release checks
+TS-0329,PLV,2026-09-29,Ilse Marquand,RET,,2.75,yes,"Image replacement, home page"
+TS-0330,OSK,2026-09-30,Sabra Kelmond,DEV,,3.5,yes,Code review changes
+TS-0331,OSK,2026-09-30,Sabra Kelmond,DEV,,2.5,yes,Reminder service
+TS-0332,OSK,2026-09-30,Bram Oduya,PM,,2.25,yes,Planning session
+TS-0333,PLV,2026-09-30,Nia Ferrant,RET,,2.25,yes,Content upload and checks
+TS-0334,PLV,2026-09-30,Teodor Valk,RET,,3.5,yes,Weekly site updates
+TS-0335,TMN,2026-09-30,Nia Ferrant,ADS,,2.25,yes,"Ad copy variants, testing"
+TS-0336,VEY,2026-09-30,Teodor Valk,RET,,2.75,yes,"Image replacement, home page"
