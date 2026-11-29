@@ -145,8 +145,8 @@ A file missing at its stage fails. Tests cover each stage.
 
 1. Before the build, the owner starts a fresh Claude session. It may read this spec and the project and shared rules, but not `data/dev/` or application code. It writes a different invented agency to `eval/holdout/`, computes amounts from the rules above with a throwaway script, checks for secrets and real names, and commits to local branch `chore/holdout`, made from `docs/spec`. It does not push. The owner spot-checks the answers.
 2. The builder's first branch starts from `chore/holdout`, so its first pull request adds the spec, holdout, `package.json` and lockfile together. The builder and its reviewers view that folder only with `git diff --stat`.
-3. Build and tune on `data/dev/` until its marks pass. Then write `eval/freeze.json`: LF-normalized hashes of the prompt, schemas, extraction script, engine, scorer and holdout inputs and answers. Merge it. A script makes the hashes, so nobody reads the holdout.
-4. Run holdout extraction **once**, set the stage to `holdout`, score, and commit the raw result.
+3. The builder writes the dev inputs and answers. Build and tune on `data/dev/` until its marks pass. Then write `eval/freeze.json`: LF-normalized hashes of the prompt, schemas, extraction script, engine, scorer and holdout inputs and answers. Merge it. A script makes the hashes, so nobody reads the holdout.
+4. Run holdout extraction **once**. Only holdout contracts and chats enter that frozen prompt, after the freeze. `expected.json` never enters any prompt, and no builder or reviewer prompt holds holdout content. This step needs the owner's approval (Open question 4). Then set the stage to `holdout`, score, and commit the raw result.
 5. Score fails if a frozen file changed. The first result is published in `REPORT.md` whatever it is. If it misses a mark, do not tune, rerun or relax anything: leave that pull request open and stop for the owner. A later fix needs a new holdout.
 6. If the holdout breaks the data contract, log the validator message and stop that part. The builder does not repair it.
 
@@ -258,3 +258,4 @@ Small pure functions, named exports, kebab-case file names, no `any`, no floatin
 1. **Vercel terms:** accept the unconfirmed Hobby terms, or choose another host? A paid plan would break the $0 limit. The site is static, so switching changes only deployment.
 2. **Amount error:** the 2% covers found leaks only, because counting a missed leak in full would usually fail the mark even at 14 of 15. Is that what you meant?
 3. **Hidden holdout:** it is committed to a public repo, so the builder is kept from it by process, not access control. Is that enough?
+4. **Shared rule:** `F:/dev/showcase/AGENTS.md` says never put `eval/holdout/` in a prompt, but the AI cannot be scored on documents it never reads. Do you approve the single exception in holdout step 4 (contracts and chats only, once, after the freeze)? Without it, an unattended run must stop there.

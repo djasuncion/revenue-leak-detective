@@ -1,6 +1,6 @@
 # Report
 
-Not run yet.
+Not run yet. The spec is a draft awaiting approval (2026-11-29).
 
 ## Result
 
