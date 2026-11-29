@@ -16,3 +16,6 @@ One line each, newest last: `YYYY-MM-DD: decision. Why.`
 2026-11-29: Chat files may hold blank lines and # headings. The spec is silent and they carry no messages.
 2026-11-29: Duplicate time lines are judged on all billed time for the client, code and month, since chargeable time has that scope. A reviewer read the rule as matching lines only; with 15 h logged and lines of 10, 10 and 5 h that reading would miss a real duplicate.
 2026-11-29: Waiver month names need the year from the message or quoted date, after review.
+2026-11-29: Extraction schema sent as draft-07 without the $schema key, because the CLI rejects the 2020-12 key. On Windows the script calls claude.exe directly, because the .cmd shim mangles JSON arguments.
+2026-11-29: First dev extraction scored 15/15 with no tuning. Dev documents were written by the same model family, so this says little about real documents.
+2026-11-29: After review, score also requires the prompt hash, all document hashes and one call per client; extraction prints no model output for holdout and can only start once.

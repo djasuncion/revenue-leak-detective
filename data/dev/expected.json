@@ -1,0 +1,187 @@
+{
+ "setId": "dev",
+ "leaks": [
+  {
+   "id": "L01",
+   "kind": "unbilled_hours",
+   "direction": "under",
+   "key": "MIR|2026-07|DESIGN",
+   "amountCentavos": 600000,
+   "why": "42 h logged, 38 billed, 4 h x 1,500"
+  },
+  {
+   "id": "L02",
+   "kind": "unbilled_hours",
+   "direction": "under",
+   "key": "HAB|2026-09|COPY",
+   "amountCentavos": 300000,
+   "why": "22.5 h logged, 20 billed, 2.5 h x 1,200"
+  },
+  {
+   "id": "L03",
+   "kind": "unbilled_hours",
+   "direction": "under",
+   "key": "LUN|2026-08|DEV",
+   "amountCentavos": 1000000,
+   "why": "26 h logged, 21 billed, 5 h x 2,000"
+  },
+  {
+   "id": "L04",
+   "kind": "over_retainer",
+   "direction": "under",
+   "key": "KAP|2026-09|RET",
+   "amountCentavos": 980000,
+   "why": "47 h against 40 (August used its hours), 7 h x 1,400"
+  },
+  {
+   "id": "L05",
+   "kind": "over_retainer",
+   "direction": "under",
+   "key": "SOL|2026-07|RET",
+   "amountCentavos": 600000,
+   "why": "6 h over, 2 billed, 4 h x 1,500"
+  },
+  {
+   "id": "L06",
+   "kind": "over_retainer",
+   "direction": "under",
+   "key": "LUN|2026-09|RET",
+   "amountCentavos": 585000,
+   "why": "4.5 h over x 1,300"
+  },
+  {
+   "id": "L07",
+   "kind": "missed_increase",
+   "direction": "under",
+   "key": "MIR|LN-006",
+   "amountCentavos": 180000,
+   "why": "20 h x 90 (1,890 due, 1,800 billed)"
+  },
+  {
+   "id": "L08",
+   "kind": "missed_increase",
+   "direction": "under",
+   "key": "SOL|LN-034",
+   "amountCentavos": 300000,
+   "why": "notice given, 48,000 due, 45,000 billed"
+  },
+  {
+   "id": "L09",
+   "kind": "wrong_rate",
+   "direction": "under",
+   "key": "HAB|LN-019",
+   "amountCentavos": 180000,
+   "why": "18 h x 100 (1,600 amended, 1,500 billed)"
+  },
+  {
+   "id": "L10",
+   "kind": "wrong_rate",
+   "direction": "over",
+   "key": "MIR|LN-007",
+   "amountCentavos": 240000,
+   "why": "16 h x 150 billed above the rate"
+  },
+  {
+   "id": "L11",
+   "kind": "wrong_rate",
+   "direction": "under",
+   "key": "LUN|LN-016",
+   "amountCentavos": 120000,
+   "why": "12 h x 100 below the rate"
+  },
+  {
+   "id": "L12",
+   "kind": "unbilled_extra",
+   "direction": "under",
+   "key": "KAP|X-KAP-01",
+   "amountCentavos": 1450000,
+   "why": "approved in chat, never billed"
+  },
+  {
+   "id": "L13",
+   "kind": "unbilled_extra",
+   "direction": "under",
+   "key": "SOL|X-SOL-02",
+   "amountCentavos": 300000,
+   "why": "9,800 approved, 6,800 billed"
+  },
+  {
+   "id": "L14",
+   "kind": "duplicate_bill",
+   "direction": "over",
+   "key": "HAB|LN-024",
+   "amountCentavos": 1200000,
+   "why": "signage job billed twice"
+  },
+  {
+   "id": "L15",
+   "kind": "duplicate_bill",
+   "direction": "over",
+   "key": "KAP|LN-011",
+   "amountCentavos": 6000000,
+   "why": "August retainer billed twice"
+  }
+ ],
+ "traps": [
+  {
+   "id": "T01",
+   "key": "KAP|2026-08|RET",
+   "looksLike": "over_retainer",
+   "why": "45 h, but 6 h carried from July"
+  },
+  {
+   "id": "T02",
+   "key": "LUN|2026-09|DEV",
+   "looksLike": "unbilled_hours",
+   "why": "34 h logged, capped at 30"
+  },
+  {
+   "id": "T03",
+   "key": "MIR|X-MIR-02",
+   "looksLike": "unbilled_extra",
+   "why": "approved, then cancelled in chat"
+  },
+  {
+   "id": "T04",
+   "key": "SOL|X-SOL-01",
+   "looksLike": "unbilled_extra",
+   "why": "included in the retainer"
+  },
+  {
+   "id": "T05",
+   "key": "KAP|LN-010",
+   "looksLike": "missed_increase",
+   "why": "increase waived for August in chat"
+  },
+  {
+   "id": "T06",
+   "key": "HAB|LN-025",
+   "looksLike": "missed_increase",
+   "why": "conditional increase, notice never sent"
+  },
+  {
+   "id": "T07",
+   "key": "SOL|LN-031",
+   "looksLike": "duplicate_bill",
+   "why": "credited"
+  },
+  {
+   "id": "T08",
+   "key": "MIR|LN-003",
+   "looksLike": "duplicate_bill",
+   "why": "legitimate split, 20 h logged"
+  },
+  {
+   "id": "T09",
+   "key": "HAB|2026-08|COPY",
+   "looksLike": "unbilled_hours",
+   "why": "billed late, 28 October"
+  },
+  {
+   "id": "T10",
+   "key": "SOL|2026-08|COPY",
+   "looksLike": "unbilled_hours",
+   "why": "COPY time waived for August in chat"
+  }
+ ]
+}

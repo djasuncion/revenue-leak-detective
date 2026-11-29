@@ -1,0 +1,219 @@
+entryId,clientId,date,person,chargeCode,jobCode,hours,billable,description
+TE-001,HAB,2026-07-01,Ivy Cabral,COPY,,3.75,yes,Edits
+TE-002,HAB,2026-07-01,Ivy Cabral,COPY,,4.5,yes,Edits
+TE-003,MIR,2026-07-01,Joel Minta,DESIGN,,4,yes,Concept sketches
+TE-004,MIR,2026-07-01,Bea Tornel,DEV,,2.75,yes,Fixes
+TE-005,HAB,2026-07-02,Joel Minta,DESIGN,,4,yes,Concept sketches
+TE-006,MIR,2026-07-02,Ana Ruelo,DESIGN,,4.25,yes,Revisions
+TE-007,SOL,2026-07-02,Ivy Cabral,COPY,,0.5,yes,Drafting
+TE-008,SOL,2026-07-02,Joel Minta,RET,,3.5,yes,Planning
+TE-009,SOL,2026-07-02,Joel Minta,RET,,1.25,yes,Social posts
+TE-010,HAB,2026-07-03,Joel Minta,DESIGN,,2.5,yes,Asset export
+TE-011,MIR,2026-07-03,Joel Minta,DESIGN,,4.75,yes,Concept sketches
+TE-012,MIR,2026-07-03,Rico Salve,DEV,,3.75,yes,Build
+TE-013,MIR,2026-07-03,Rico Salve,DEV,,1,no,Internal meeting
+TE-014,SOL,2026-07-03,Joel Minta,RET,,3.25,yes,Social posts
+TE-015,HAB,2026-07-06,Ana Ruelo,DESIGN,,0.25,yes,Layout round
+TE-016,SOL,2026-07-06,Joel Minta,RET,,2,yes,Planning
+TE-017,LUN,2026-07-07,Ivy Cabral,RET,,2.75,yes,Email send
+TE-018,LUN,2026-07-08,Bea Tornel,DEV,,1.25,yes,Integration
+TE-019,MIR,2026-07-08,Ana Ruelo,DESIGN,,3.25,yes,Asset export
+TE-020,SOL,2026-07-08,Joel Minta,RET,,2.75,yes,Email send
+TE-021,SOL,2026-07-08,Ivy Cabral,RET,,3.25,yes,Social posts
+TE-022,SOL,2026-07-09,Ana Ruelo,RET,,3.75,yes,Email send
+TE-023,KAP,2026-07-10,Ivy Cabral,RET,,2.25,yes,Planning
+TE-024,SOL,2026-07-10,Joel Minta,RET,,3.25,yes,Email send
+TE-025,SOL,2026-07-10,Ana Ruelo,RET,,3.5,yes,Planning
+TE-026,HAB,2026-07-13,Ivy Cabral,COPY,,1.75,yes,Edits
+TE-027,HAB,2026-07-13,Joel Minta,DESIGN,,1,no,Internal meeting
+TE-028,KAP,2026-07-13,Joel Minta,RET,,3.25,yes,Menu and poster updates
+TE-029,MIR,2026-07-13,Ana Ruelo,DESIGN,,2.25,yes,Revisions
+TE-030,MIR,2026-07-13,Joel Minta,DESIGN,,3.25,yes,Revisions
+TE-031,MIR,2026-07-13,Rico Salve,DEV,,5,yes,Testing
+TE-032,SOL,2026-07-13,Ana Ruelo,RET,,2,yes,Social posts
+TE-033,HAB,2026-07-14,Ana Ruelo,DESIGN,,5,yes,Layout round
+TE-034,KAP,2026-07-14,Joel Minta,RET,,1.75,yes,Menu and poster updates
+TE-035,KAP,2026-07-14,Ana Ruelo,RET,,4,yes,Planning
+TE-036,LUN,2026-07-14,Bea Tornel,DEV,,3.25,yes,Build
+TE-037,MIR,2026-07-14,Joel Minta,DESIGN,,3.5,yes,Concept sketches
+TE-038,MIR,2026-07-14,Bea Tornel,DEV,,0.75,yes,Build
+TE-039,LUN,2026-07-15,Ana Ruelo,RET,,2,yes,Planning
+TE-040,SOL,2026-07-15,Ivy Cabral,COPY,,1.75,yes,Drafting
+TE-041,SOL,2026-07-15,Ivy Cabral,COPY,,3,yes,Edits
+TE-042,HAB,2026-07-16,Ana Ruelo,,X-HAB-01,6,yes,Fixed-price job
+TE-043,HAB,2026-07-16,Ivy Cabral,COPY,,2.5,yes,Proofreading
+TE-044,LUN,2026-07-16,Rico Salve,DEV,,1,no,Internal meeting
+TE-045,SOL,2026-07-16,Ivy Cabral,COPY,,2.75,yes,Edits
+TE-046,KAP,2026-07-17,Joel Minta,RET,,0.75,yes,Social posts
+TE-047,MIR,2026-07-17,Ana Ruelo,DESIGN,,2.25,yes,Concept sketches
+TE-048,MIR,2026-07-17,Bea Tornel,DEV,,2,yes,Fixes
+TE-049,SOL,2026-07-17,Ana Ruelo,,X-SOL-01,1.5,yes,Fixed-price job
+TE-050,MIR,2026-07-20,Ana Ruelo,DESIGN,,1,no,Internal meeting
+TE-051,MIR,2026-07-20,Rico Salve,DEV,,1.5,yes,Fixes
+TE-052,MIR,2026-07-21,Ana Ruelo,,X-MIR-01,5,yes,Fixed-price job
+TE-053,MIR,2026-07-21,Ana Ruelo,DESIGN,,1.25,yes,Revisions
+TE-054,HAB,2026-07-22,Joel Minta,DESIGN,,2,yes,Concept sketches
+TE-055,HAB,2026-07-22,Ana Ruelo,DESIGN,,4.25,yes,Layout round
+TE-056,KAP,2026-07-22,Joel Minta,RET,,4.75,yes,Menu and poster updates
+TE-057,KAP,2026-07-22,Joel Minta,RET,,4.75,yes,Menu and poster updates
+TE-058,LUN,2026-07-22,Joel Minta,RET,,3.75,yes,Menu and poster updates
+TE-059,MIR,2026-07-22,Joel Minta,DESIGN,,4.25,yes,Layout round
+TE-060,MIR,2026-07-22,Ana Ruelo,DESIGN,,1.75,yes,Asset export
+TE-061,MIR,2026-07-22,Rico Salve,DEV,,1.75,yes,Testing
+TE-062,HAB,2026-07-23,Ivy Cabral,COPY,,3.5,yes,Drafting
+TE-063,LUN,2026-07-23,Bea Tornel,DEV,,4.25,yes,Build
+TE-064,LUN,2026-07-23,Ana Ruelo,RET,,1.75,yes,Email send
+TE-065,MIR,2026-07-23,Ana Ruelo,DESIGN,,2.25,yes,Concept sketches
+TE-066,MIR,2026-07-23,Rico Salve,DEV,,2.5,yes,Build
+TE-067,KAP,2026-07-24,Ivy Cabral,RET,,4.5,yes,Menu and poster updates
+TE-068,LUN,2026-07-24,Ana Ruelo,RET,,5,yes,Email send
+TE-069,KAP,2026-07-27,Ivy Cabral,RET,,4,yes,Menu and poster updates
+TE-070,LUN,2026-07-27,Rico Salve,DEV,,3.25,yes,Fixes
+TE-071,LUN,2026-07-27,Ivy Cabral,RET,,2.75,yes,Menu and poster updates
+TE-072,MIR,2026-07-27,Joel Minta,DESIGN,,5,yes,Layout round
+TE-073,SOL,2026-07-27,Joel Minta,RET,,3.5,yes,Planning
+TE-074,KAP,2026-07-28,Ana Ruelo,RET,,4,yes,Email send
+TE-075,SOL,2026-07-28,Ivy Cabral,RET,,4,yes,Social posts
+TE-076,HAB,2026-08-03,Ivy Cabral,COPY,,2.5,yes,Drafting
+TE-077,HAB,2026-08-03,Joel Minta,DESIGN,,4,yes,Asset export
+TE-078,KAP,2026-08-03,Joel Minta,RET,,3,yes,Email send
+TE-079,KAP,2026-08-03,Ana Ruelo,RET,,4,yes,Planning
+TE-080,MIR,2026-08-03,Ana Ruelo,DESIGN,,3.5,yes,Asset export
+TE-081,HAB,2026-08-04,Ivy Cabral,COPY,,2,yes,Edits
+TE-082,HAB,2026-08-04,Joel Minta,DESIGN,,2.25,yes,Revisions
+TE-083,KAP,2026-08-04,Joel Minta,RET,,4.5,yes,Menu and poster updates
+TE-084,MIR,2026-08-04,Rico Salve,DEV,,3,yes,Integration
+TE-085,MIR,2026-08-04,Rico Salve,DEV,,1.75,yes,Build
+TE-086,SOL,2026-08-04,Ana Ruelo,RET,,2.75,yes,Email send
+TE-087,SOL,2026-08-04,Ivy Cabral,RET,,3.75,yes,Planning
+TE-088,KAP,2026-08-05,Ana Ruelo,RET,,4.5,yes,Email send
+TE-089,LUN,2026-08-05,Bea Tornel,DEV,,2.5,yes,Build
+TE-090,LUN,2026-08-05,Ivy Cabral,RET,,0.75,yes,Planning
+TE-091,MIR,2026-08-05,Joel Minta,DESIGN,,2.5,yes,Asset export
+TE-092,MIR,2026-08-05,Bea Tornel,DEV,,4,yes,Build
+TE-093,SOL,2026-08-05,Ivy Cabral,RET,,2.75,yes,Planning
+TE-094,KAP,2026-08-06,Ana Ruelo,RET,,2.5,yes,Planning
+TE-095,LUN,2026-08-07,Joel Minta,RET,,4.5,yes,Planning
+TE-096,MIR,2026-08-07,Ana Ruelo,DESIGN,,3.5,yes,Concept sketches
+TE-097,MIR,2026-08-07,Rico Salve,DEV,,3.25,yes,Integration
+TE-098,HAB,2026-08-10,Joel Minta,DESIGN,,2.5,yes,Layout round
+TE-099,MIR,2026-08-10,Joel Minta,DESIGN,,2.25,yes,Revisions
+TE-100,SOL,2026-08-11,Joel Minta,RET,,5,yes,Planning
+TE-101,HAB,2026-08-12,Ivy Cabral,COPY,,2.75,yes,Proofreading
+TE-102,LUN,2026-08-12,Joel Minta,RET,,4.75,yes,Email send
+TE-103,MIR,2026-08-12,Joel Minta,DESIGN,,3.5,yes,Revisions
+TE-104,MIR,2026-08-12,Joel Minta,DESIGN,,4.25,yes,Revisions
+TE-105,MIR,2026-08-13,Ana Ruelo,DESIGN,,1,no,Internal meeting
+TE-106,MIR,2026-08-14,Joel Minta,DESIGN,,2.5,yes,Concept sketches
+TE-107,SOL,2026-08-14,Joel Minta,RET,,4.75,yes,Planning
+TE-108,HAB,2026-08-17,Joel Minta,DESIGN,,5,yes,Concept sketches
+TE-109,KAP,2026-08-19,Ivy Cabral,RET,,4.5,yes,Social posts
+TE-110,KAP,2026-08-19,Ana Ruelo,RET,,1.75,yes,Email send
+TE-111,LUN,2026-08-19,Rico Salve,DEV,,2,yes,Testing
+TE-112,LUN,2026-08-19,Bea Tornel,DEV,,1,no,Internal meeting
+TE-113,LUN,2026-08-19,Joel Minta,RET,,4.25,yes,Planning
+TE-114,MIR,2026-08-19,Joel Minta,DESIGN,,4.25,yes,Asset export
+TE-115,MIR,2026-08-19,Bea Tornel,DEV,,4.25,yes,Testing
+TE-116,HAB,2026-08-20,Ivy Cabral,COPY,,2.75,yes,Edits
+TE-117,HAB,2026-08-20,Joel Minta,DESIGN,,3,yes,Revisions
+TE-118,HAB,2026-08-20,Ana Ruelo,DESIGN,,1,no,Internal meeting
+TE-119,KAP,2026-08-20,Ana Ruelo,,X-KAP-01,7.5,yes,Fixed-price job
+TE-120,LUN,2026-08-20,Bea Tornel,DEV,,1.75,yes,Testing
+TE-121,MIR,2026-08-20,Rico Salve,DEV,,1,no,Internal meeting
+TE-122,SOL,2026-08-20,Ivy Cabral,COPY,,3,yes,Proofreading
+TE-123,HAB,2026-08-21,Ivy Cabral,COPY,,2.25,yes,Drafting
+TE-124,KAP,2026-08-21,Ivy Cabral,RET,,2.5,yes,Email send
+TE-125,LUN,2026-08-21,Rico Salve,DEV,,4,yes,Integration
+TE-126,LUN,2026-08-21,Bea Tornel,DEV,,5,yes,Testing
+TE-127,LUN,2026-08-21,Joel Minta,RET,,3.25,yes,Menu and poster updates
+TE-128,SOL,2026-08-21,Ivy Cabral,RET,,4,yes,Email send
+TE-129,LUN,2026-08-24,Bea Tornel,DEV,,4.5,yes,Testing
+TE-130,SOL,2026-08-24,Ana Ruelo,,X-SOL-02,5.25,yes,Fixed-price job
+TE-131,SOL,2026-08-24,Ivy Cabral,RET,,3.25,yes,Menu and poster updates
+TE-132,KAP,2026-08-25,Ana Ruelo,RET,,2.75,yes,Social posts
+TE-133,MIR,2026-08-25,Ana Ruelo,DESIGN,,2,yes,Asset export
+TE-134,HAB,2026-08-26,Ivy Cabral,COPY,,4.25,yes,Proofreading
+TE-135,HAB,2026-08-26,Ana Ruelo,DESIGN,,3,yes,Revisions
+TE-136,KAP,2026-08-26,Joel Minta,RET,,2.5,yes,Menu and poster updates
+TE-137,KAP,2026-08-26,Joel Minta,RET,,2.75,yes,Planning
+TE-138,MIR,2026-08-26,Bea Tornel,DEV,,3.75,yes,Fixes
+TE-139,HAB,2026-08-27,Ivy Cabral,COPY,,2.5,yes,Proofreading
+TE-140,HAB,2026-08-27,Joel Minta,DESIGN,,4.25,yes,Revisions
+TE-141,KAP,2026-08-27,Joel Minta,RET,,2.25,yes,Email send
+TE-142,LUN,2026-08-27,Bea Tornel,DEV,,3.25,yes,Testing
+TE-143,LUN,2026-08-27,Ana Ruelo,RET,,2.5,yes,Menu and poster updates
+TE-144,MIR,2026-08-27,Joel Minta,DESIGN,,1.75,yes,Revisions
+TE-145,KAP,2026-08-28,Ivy Cabral,RET,,4.25,yes,Planning
+TE-146,KAP,2026-08-28,Joel Minta,RET,,3.25,yes,Menu and poster updates
+TE-147,LUN,2026-08-28,Bea Tornel,DEV,,3,yes,Integration
+TE-148,SOL,2026-08-28,Ana Ruelo,RET,,1.75,yes,Social posts
+TE-149,HAB,2026-09-01,Joel Minta,DESIGN,,2.5,yes,Concept sketches
+TE-150,LUN,2026-09-01,Rico Salve,DEV,,2.75,yes,Build
+TE-151,KAP,2026-09-02,Ana Ruelo,RET,,2.75,yes,Email send
+TE-152,KAP,2026-09-02,Ana Ruelo,RET,,1.75,yes,Email send
+TE-153,LUN,2026-09-02,Rico Salve,DEV,,3.5,yes,Testing
+TE-154,KAP,2026-09-03,Ana Ruelo,RET,,4,yes,Social posts
+TE-155,LUN,2026-09-03,Bea Tornel,DEV,,4.75,yes,Fixes
+TE-156,MIR,2026-09-03,Ana Ruelo,DESIGN,,1,no,Internal meeting
+TE-157,SOL,2026-09-03,Joel Minta,RET,,4.5,yes,Email send
+TE-158,SOL,2026-09-03,Ana Ruelo,RET,,5,yes,Menu and poster updates
+TE-159,HAB,2026-09-04,Ana Ruelo,DESIGN,,3.25,yes,Asset export
+TE-160,LUN,2026-09-04,Ivy Cabral,RET,,1.75,yes,Social posts
+TE-161,SOL,2026-09-04,Ana Ruelo,RET,,3.75,yes,Email send
+TE-162,LUN,2026-09-07,Rico Salve,DEV,,5,yes,Build
+TE-163,LUN,2026-09-07,Bea Tornel,DEV,,1.5,yes,Testing
+TE-164,HAB,2026-09-08,Ivy Cabral,COPY,,4.5,yes,Proofreading
+TE-165,KAP,2026-09-08,Ana Ruelo,RET,,3.5,yes,Menu and poster updates
+TE-166,KAP,2026-09-08,Joel Minta,RET,,2.5,yes,Planning
+TE-167,MIR,2026-09-08,Bea Tornel,DEV,,3.5,yes,Integration
+TE-168,MIR,2026-09-08,Bea Tornel,DEV,,1,no,Internal meeting
+TE-169,SOL,2026-09-08,Ivy Cabral,RET,,2,yes,Social posts
+TE-170,KAP,2026-09-09,Ivy Cabral,RET,,3,yes,Email send
+TE-171,HAB,2026-09-10,Ivy Cabral,COPY,,4.25,yes,Proofreading
+TE-172,LUN,2026-09-10,Bea Tornel,DEV,,4.25,yes,Build
+TE-173,LUN,2026-09-10,Ivy Cabral,RET,,1.75,yes,Social posts
+TE-174,MIR,2026-09-10,Ana Ruelo,DESIGN,,4.5,yes,Layout round
+TE-175,MIR,2026-09-10,Rico Salve,DEV,,2.25,yes,Testing
+TE-176,SOL,2026-09-10,Joel Minta,RET,,0.25,yes,Planning
+TE-177,HAB,2026-09-11,Ana Ruelo,DESIGN,,3.25,yes,Revisions
+TE-178,KAP,2026-09-11,Ana Ruelo,RET,,3.75,yes,Menu and poster updates
+TE-179,KAP,2026-09-11,Ana Ruelo,RET,,4.25,yes,Social posts
+TE-180,KAP,2026-09-11,Joel Minta,RET,,5,yes,Email send
+TE-181,LUN,2026-09-14,Joel Minta,RET,,4.5,yes,Social posts
+TE-182,MIR,2026-09-14,Ana Ruelo,DESIGN,,4.75,yes,Revisions
+TE-183,MIR,2026-09-14,Rico Salve,DEV,,4,yes,Fixes
+TE-184,SOL,2026-09-14,Ivy Cabral,COPY,,4.25,yes,Proofreading
+TE-185,HAB,2026-09-15,Ivy Cabral,COPY,,1.75,yes,Edits
+TE-186,LUN,2026-09-15,Rico Salve,DEV,,1.5,yes,Testing
+TE-187,LUN,2026-09-15,Joel Minta,RET,,4.75,yes,Email send
+TE-188,MIR,2026-09-15,Joel Minta,DESIGN,,0.25,yes,Concept sketches
+TE-189,SOL,2026-09-15,Ana Ruelo,RET,,2.25,yes,Menu and poster updates
+TE-190,HAB,2026-09-16,Ivy Cabral,COPY,,3.5,yes,Drafting
+TE-191,HAB,2026-09-17,Ivy Cabral,COPY,,4.5,yes,Edits
+TE-192,HAB,2026-09-17,Ivy Cabral,COPY,,3.75,yes,Edits
+TE-193,LUN,2026-09-17,Rico Salve,DEV,,1.25,yes,Integration
+TE-194,LUN,2026-09-17,Ana Ruelo,RET,,2.75,yes,Menu and poster updates
+TE-195,MIR,2026-09-17,Rico Salve,DEV,,4.25,yes,Build
+TE-196,SOL,2026-09-17,Ana Ruelo,RET,,2.25,yes,Menu and poster updates
+TE-197,HAB,2026-09-18,Ana Ruelo,DESIGN,,3.75,yes,Revisions
+TE-198,KAP,2026-09-18,Joel Minta,RET,,4.75,yes,Menu and poster updates
+TE-199,LUN,2026-09-18,Rico Salve,DEV,,2.25,yes,Fixes
+TE-200,SOL,2026-09-18,Joel Minta,RET,,3.75,yes,Email send
+TE-201,LUN,2026-09-21,Bea Tornel,DEV,,2.25,yes,Testing
+TE-202,MIR,2026-09-22,Ana Ruelo,DESIGN,,2,yes,Revisions
+TE-203,LUN,2026-09-23,Ana Ruelo,RET,,2.75,yes,Email send
+TE-204,LUN,2026-09-23,Ana Ruelo,RET,,4.75,yes,Social posts
+TE-205,SOL,2026-09-23,Ivy Cabral,COPY,,1.75,yes,Drafting
+TE-206,HAB,2026-09-24,Ivy Cabral,COPY,,0.25,yes,Edits
+TE-207,HAB,2026-09-24,Ana Ruelo,DESIGN,,3,yes,Asset export
+TE-208,KAP,2026-09-24,Joel Minta,RET,,5,yes,Menu and poster updates
+TE-209,KAP,2026-09-24,Ana Ruelo,RET,,3,yes,Social posts
+TE-210,HAB,2026-09-25,Joel Minta,DESIGN,,4.25,yes,Layout round
+TE-211,HAB,2026-09-25,Joel Minta,DESIGN,,1,no,Internal meeting
+TE-212,LUN,2026-09-25,Bea Tornel,DEV,,1,no,Internal meeting
+TE-213,MIR,2026-09-25,Joel Minta,DESIGN,,4.5,yes,Asset export
+TE-214,KAP,2026-09-28,Joel Minta,RET,,3.75,yes,Social posts
+TE-215,LUN,2026-09-28,Rico Salve,DEV,,5,yes,Build
+TE-216,LUN,2026-09-28,Ivy Cabral,RET,,1.5,yes,Menu and poster updates
+TE-217,SOL,2026-09-28,Ivy Cabral,RET,,3.5,yes,Menu and poster updates
+TE-218,SOL,2026-09-28,Ana Ruelo,RET,,1.75,yes,Email send

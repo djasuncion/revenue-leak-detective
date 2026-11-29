@@ -1,0 +1,701 @@
+{
+ "setId": "dev",
+ "date": "2026-11-29T05:42:14.657Z",
+ "cliVersion": "2.1.332 (Claude Code)",
+ "model": "claude-opus-5-5",
+ "promptHash": "a0e2971d2031ee4ae4fb9775a5094ca6a19d668c0e6d6a32d8ece1742628b414",
+ "inputHashes": {
+  "chats/HAB.md": "5b50500beba89b67eb97da24a360d7cce4358aeca549c52071445ae8d23ac378",
+  "chats/KAP.md": "fbe485078ef113f5581d36233d7e6fe0f46a2ba6127e6b2fd5c92e558809c93d",
+  "chats/LUN.md": "7d5367f777bc43e2ca5a7254b691f6db98b4fb37f76b87f671989040c0f55c8e",
+  "chats/MIR.md": "4ca90f2ae5df1689a1c4e56ef706b5dc6d0322e82c857a2a53281c772ff2f2ab",
+  "chats/SOL.md": "bd7a572b01e69546a4597a1cd42fd836ef5fec017e494bfb232dfa3c1ab22afa",
+  "contracts/HAB-a1.md": "bb426fc8392ae8718c42c1df80555fea34b8166269d0ecb688825c9eaf9268ce",
+  "contracts/HAB.md": "44ac6dcbfda194e6aafd50e5045dcb7dc804800459061d75f472d8c8a99ecc63",
+  "contracts/KAP.md": "a58b59f2b91e95f41376ab574c988a070105d9bf9303a9093a1fd67821ade1f0",
+  "contracts/LUN.md": "749b03aa3e0d8d1f36e76f89091b1f04a059344172ce8ee643ff285f507b642c",
+  "contracts/MIR.md": "5d7d19b2e9fae2868a0e4d29a8e72782b5aa217cd6c4b827815c2c167f47dc1f",
+  "contracts/SOL.md": "5f16e1bb84a88416d54aada16e6b4f685e62caf4abdf07bb6f63de143e334827"
+ },
+ "calls": [
+  {
+   "clientId": "MIR",
+   "facts": [
+    {
+     "type": "rate",
+     "chargeCode": "DESIGN",
+     "jobCode": null,
+     "amount": 1500,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-01-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/MIR.md",
+       "quote": "Design work (DESIGN) is billed at PHP 1,500.00 per hour from 1 January 2026."
+      }
+     ]
+    },
+    {
+     "type": "rate",
+     "chargeCode": "DEV",
+     "jobCode": null,
+     "amount": 1800,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-01-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/MIR.md",
+       "quote": "Development work (DEV) is billed at PHP 1,800.00 per hour from 1 January 2026."
+      }
+     ]
+    },
+    {
+     "type": "increase",
+     "chargeCode": "DEV",
+     "jobCode": null,
+     "amount": null,
+     "newAmount": null,
+     "percent": 5,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": false,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-08-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/MIR.md",
+       "quote": "The DEV rate rises by 5% on 1 August 2026."
+      }
+     ]
+    },
+    {
+     "type": "extra",
+     "chargeCode": null,
+     "jobCode": "X-MIR-01",
+     "amount": 8000,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": "approved",
+     "target": null,
+     "effectiveFrom": null,
+     "date": "2026-07-08",
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "chats/MIR.md",
+       "quote": "[2026-07-08 15:22] Paolo (Client): Yes please, start X-MIR-01 at PHP 8,000.00."
+      }
+     ]
+    },
+    {
+     "type": "extra",
+     "chargeCode": null,
+     "jobCode": "X-MIR-02",
+     "amount": 11500,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": "approved",
+     "target": null,
+     "effectiveFrom": null,
+     "date": "2026-08-05",
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "chats/MIR.md",
+       "quote": "[2026-08-05 08:45] Paolo (Client): OK, go ahead with X-MIR-02 for PHP 11,500.00."
+      }
+     ]
+    },
+    {
+     "type": "extra",
+     "chargeCode": null,
+     "jobCode": "X-MIR-02",
+     "amount": null,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": "cancelled",
+     "target": null,
+     "effectiveFrom": null,
+     "date": "2026-08-07",
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "chats/MIR.md",
+       "quote": "[2026-08-07 16:20] Paolo (Client): Sorry Ines, the teaser was pulled by management. Please drop X-MIR-02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "clientId": "KAP",
+   "facts": [
+    {
+     "type": "retainer",
+     "chargeCode": "RET",
+     "jobCode": null,
+     "amount": null,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": 60000,
+     "includedHours": 40,
+     "overageRate": 1400,
+     "rollover": "next_month",
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-01-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/KAP.md",
+       "quote": "From 1 January 2026 the Client pays a monthly retainer fee (RET) of PHP 60,000.00, which includes 40 hours of work per month. Time beyond the hours available is charged as overage (OVER) at PHP 1,400.00 per hour. Included hours not used in a month may be used in the following month only, and then they lapse."
+      }
+     ]
+    },
+    {
+     "type": "increase",
+     "chargeCode": "RET",
+     "jobCode": null,
+     "amount": null,
+     "newAmount": 63000,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": false,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-08-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/KAP.md",
+       "quote": "The retainer fee (RET) becomes PHP 63,000.00 per month on 1 August 2026."
+      }
+     ]
+    },
+    {
+     "type": "waiver",
+     "chargeCode": "RET",
+     "jobCode": null,
+     "amount": null,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": "increase",
+     "effectiveFrom": null,
+     "date": "2026-07-28",
+     "fromMonth": "2026-08",
+     "toMonth": "2026-08",
+     "evidence": [
+      {
+       "file": "chats/KAP.md",
+       "quote": "We will skip the RET increase for August, then move to the new fee in September."
+      },
+      {
+       "file": "chats/KAP.md",
+       "quote": "[2026-07-28 17:40]"
+      }
+     ]
+    },
+    {
+     "type": "extra",
+     "chargeCode": null,
+     "jobCode": "X-KAP-01",
+     "amount": 14500,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": "approved",
+     "target": null,
+     "effectiveFrom": null,
+     "date": "2026-08-06",
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "chats/KAP.md",
+       "quote": "[2026-08-06 15:48] Lena (Client): Lovely, let us do it. Please put X-KAP-01 at PHP 14,500.00 on the schedule for the 20th."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "clientId": "LUN",
+   "facts": [
+    {
+     "type": "retainer",
+     "chargeCode": "RET",
+     "jobCode": null,
+     "amount": null,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": 32000,
+     "includedHours": 20,
+     "overageRate": 1300,
+     "rollover": "none",
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-01-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/LUN.md",
+       "quote": "The monthly retainer (RET) is PHP 32,000.00 and covers 20 hours each month, starting 1 January 2026. Any time past that is overage (OVER) at PHP 1,300.00 per hour. Unused hours lapse at month end."
+      }
+     ]
+    },
+    {
+     "type": "rate",
+     "chargeCode": "DEV",
+     "jobCode": null,
+     "amount": 2000,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-01-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/LUN.md",
+       "quote": "Development (DEV) is charged by the hour at PHP 2,000.00 from 1 January 2026."
+      }
+     ]
+    },
+    {
+     "type": "cap",
+     "chargeCode": "DEV",
+     "jobCode": null,
+     "amount": null,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": 30,
+     "status": null,
+     "target": null,
+     "effectiveFrom": null,
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/LUN.md",
+       "quote": "Billing for DEV shall not exceed 30 hours in any month"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "clientId": "HAB",
+   "facts": [
+    {
+     "type": "rate",
+     "chargeCode": "DESIGN",
+     "jobCode": null,
+     "amount": 1550,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-01-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/HAB.md",
+       "quote": "DESIGN | PHP 1,550.00 per hour from 1 January 2026"
+      }
+     ]
+    },
+    {
+     "type": "rate",
+     "chargeCode": "COPY",
+     "jobCode": null,
+     "amount": 1200,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-01-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/HAB.md",
+       "quote": "COPY | PHP 1,200.00 per hour from 1 January 2026"
+      }
+     ]
+    },
+    {
+     "type": "rate",
+     "chargeCode": "DESIGN",
+     "jobCode": null,
+     "amount": 1600,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-07-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/HAB-a1.md",
+       "quote": "(DESIGN) is PHP 1,600.00 per hour from 1 July 2026"
+      }
+     ]
+    },
+    {
+     "type": "increase",
+     "chargeCode": "DESIGN",
+     "jobCode": null,
+     "amount": null,
+     "newAmount": null,
+     "percent": 10,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": true,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-09-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/HAB.md",
+       "quote": "The DESIGN rate may rise by 10% on 1 September 2026, but only if the Agency sends the Client written notice beforehand."
+      }
+     ]
+    },
+    {
+     "type": "extra",
+     "chargeCode": null,
+     "jobCode": "X-HAB-01",
+     "amount": 12000,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": "approved",
+     "target": null,
+     "effectiveFrom": null,
+     "date": "2026-07-15",
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "chats/HAB.md",
+       "quote": "[2026-07-15 14:44] Dario (Client): Approved. Proceed with X-HAB-01 at PHP 12,000.00."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "clientId": "SOL",
+   "facts": [
+    {
+     "type": "retainer",
+     "chargeCode": "RET",
+     "jobCode": null,
+     "amount": null,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": 45000,
+     "includedHours": 30,
+     "overageRate": 1500,
+     "rollover": "none",
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-01-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/SOL.md",
+       "quote": "Starting 1 January 2026, the retainer (RET) costs PHP 45,000.00 a month and includes 30 hours. Hours above that are overage (OVER), charged at PHP 1,500.00 per hour. Hours do not carry over."
+      }
+     ]
+    },
+    {
+     "type": "rate",
+     "chargeCode": "COPY",
+     "jobCode": null,
+     "amount": 1100,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-01-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/SOL.md",
+       "quote": "Copywriting (COPY) outside the retainer is PHP 1,100.00 per hour from 1 January 2026."
+      }
+     ]
+    },
+    {
+     "type": "increase",
+     "chargeCode": "RET",
+     "jobCode": null,
+     "amount": null,
+     "newAmount": 48000,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": true,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-09-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/SOL.md",
+       "quote": "The Agency may set the retainer fee (RET) at PHP 48,000.00 per month from 1 September 2026. The change takes effect only if the Agency gives written notice first."
+      }
+     ]
+    },
+    {
+     "type": "notice",
+     "chargeCode": "RET",
+     "jobCode": null,
+     "amount": null,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-09-01",
+     "date": "2026-08-24",
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "chats/SOL.md",
+       "quote": "[2026-08-24 14:30] Ines (Agency): As the agreement requires, this is our notice that the RET fee moves to the new amount on 1 September 2026."
+      }
+     ]
+    },
+    {
+     "type": "extra",
+     "chargeCode": null,
+     "jobCode": "X-SOL-01",
+     "amount": null,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": "included",
+     "target": null,
+     "effectiveFrom": null,
+     "date": "2026-07-14",
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "chats/SOL.md",
+       "quote": "[2026-07-14 13:25] Ines (Agency): Sure. X-SOL-01 counts as part of the retainer work, so there is no separate price for it."
+      }
+     ]
+    },
+    {
+     "type": "extra",
+     "chargeCode": null,
+     "jobCode": "X-SOL-02",
+     "amount": 9800,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": "approved",
+     "target": null,
+     "effectiveFrom": null,
+     "date": "2026-08-05",
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "chats/SOL.md",
+       "quote": "[2026-08-05 16:05] Tomas (Client): That works for us, X-SOL-02 at PHP 9,800.00 is fine."
+      }
+     ]
+    },
+    {
+     "type": "waiver",
+     "chargeCode": "COPY",
+     "jobCode": null,
+     "amount": null,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": "charge",
+     "effectiveFrom": null,
+     "date": "2026-08-12",
+     "fromMonth": "2026-08",
+     "toMonth": "2026-08",
+     "evidence": [
+      {
+       "file": "chats/SOL.md",
+       "quote": "[2026-08-12 11:15] Ines (Agency): We are sorry about that. The COPY time in August is on us, we will not charge for it."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

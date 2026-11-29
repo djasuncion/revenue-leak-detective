@@ -1,0 +1,22 @@
+[
+  {
+    "clientId": "MIR",
+    "name": "Mirabel Homewares"
+  },
+  {
+    "clientId": "KAP",
+    "name": "Kapeline Coffee Bars"
+  },
+  {
+    "clientId": "LUN",
+    "name": "Luntara Clinics"
+  },
+  {
+    "clientId": "HAB",
+    "name": "Habanga Ferries"
+  },
+  {
+    "clientId": "SOL",
+    "name": "Solvena Tutors"
+  }
+]

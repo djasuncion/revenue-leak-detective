@@ -9,3 +9,4 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Draft V1 spec (`docs/SPEC.md`).
 - V1 plan and tasks (`tasks/`).
 - Next.js static export, `verify` and `score` (stage `setup`).
+- Engine, quote check, dev data, scorer and extraction. Dev extraction scored at stage `dev`.

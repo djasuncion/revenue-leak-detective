@@ -13,7 +13,10 @@
     "test": "vitest run --coverage",
     "build": "next build",
     "verify": "npm run lint && npm run typecheck && npm run test && npm run build",
-    "score": "node scripts/score.ts"
+    "score": "node scripts/score.ts",
+    "check:data": "node scripts/check-data.ts",
+    "extract": "node scripts/extract.ts",
+    "freeze": "node scripts/freeze.ts"
   },
   "dependencies": {
     "next": "^16.4.6",
