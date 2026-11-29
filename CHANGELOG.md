@@ -7,3 +7,4 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Added
 - Project folders, rules and brief.
 - Draft V1 spec (`docs/SPEC.md`).
+- Draft V1 plan (`tasks/plan.md`).
