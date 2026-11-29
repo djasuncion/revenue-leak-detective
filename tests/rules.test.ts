@@ -141,11 +141,26 @@ describe('prices', () => {
   });
 });
 
+test('a raised price shows where it started and each change', () => {
+  const result = run([rate(1000), increase()], [time('2026-08-03', 1)], [line({ serviceMonth: '2026-08' })]);
+  expect(result.findings[0]!.steps.map((s) => s.value)).toEqual(
+    ['PHP 1,000.00', 'PHP 1,100.00', 'PHP 1,100.00', 'PHP 1,000.00', 'PHP 100.00']);
+});
+
 describe('retainer overage', () => {
   test('time beyond included time, less billed overage', () => {
     expect(brief(run([retainer()], [time('2026-07-01', 13, 'RET')], [overLine(1)])))
       .toEqual(['over_retainer/under/TST|2026-07|RET/200000']);
     expect(run([retainer()], [time('2026-07-01', 10, 'RET')], []).findings).toEqual([]);
+  });
+  test('each month of hours is shown on its own step', () => {
+    const july = time('2026-07-01', 2, 'RET');
+    const august = time('2026-08-01', 20, 'RET');
+    const { steps } = run([retainer({ rollover: 'next_month' })], [july, august], []).findings.find((f) => f.month === '2026-08')!;
+    const rowsOf = (label: string) => steps.find((s) => s.label.startsWith(label))!.sources.filter((s) => s.type === 'time').map((s) => s.id);
+    expect(rowsOf('Time logged on the retainer')).toEqual([august.entryId]);
+    expect(rowsOf('Time beyond the retainer')).toEqual([august.entryId]);
+    expect(rowsOf('Unused hours carried')).toEqual([july.entryId]);
   });
   test('rollover carries one month and not into the first', () => {
     const facts = [retainer({ rollover: 'next_month' })];
@@ -190,6 +205,14 @@ describe('duplicates and credits', () => {
     const first = line({ unitPrice: 90000, lineId: 'a' });
     expect(brief(run([rate(1000)], [time('2026-07-01', 1)], [first, again])).sort())
       .toEqual([`duplicate_bill/over/TST|${again.lineId}/90000`, 'wrong_rate/under/TST|a/10000']);
+  });
+  test('a repeated overage line can reach the carried hours', () => {
+    const facts = [retainer({ rollover: 'next_month' })];
+    const july = time('2026-07-01', 8, 'RET');
+    const rows = [july, time('2026-08-01', 13, 'RET')];
+    const result = run(facts, rows, [overLine(1, { serviceMonth: '2026-08', lineId: 'a' }), overLine(1, { serviceMonth: '2026-08', lineId: 'b' })]);
+    const duplicate = result.findings.find((f) => f.kind === 'duplicate_bill')!;
+    expect(duplicate.steps.some((s) => s.sources.some((x) => x.id === july.entryId))).toBe(true);
   });
   test('repeated overage, and repeats that cannot be checked', () => {
     const again = overLine(1);

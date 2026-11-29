@@ -19,3 +19,7 @@ One line each, newest last: `YYYY-MM-DD: decision. Why.`
 2026-11-29: Extraction schema sent as draft-07 without the $schema key, because the CLI rejects the 2020-12 key. On Windows the script calls claude.exe directly, because the .cmd shim mangles JSON arguments.
 2026-11-29: First dev extraction scored 15/15 with no tuning. Dev documents were written by the same model family, so this says little about real documents.
 2026-11-29: After review, score also requires the prompt hash, all document hashes and one call per client; extraction prints no model output for holdout and can only start once.
+2026-11-29: Fonts are Libre Franklin and Courier Prime (OFL), from @fontsource dev dependencies, so nothing loads from another host. shadcn's CLI was blocked (EALLOWSCRIPTS), so the UI uses native elements and Tailwind.
+2026-11-29: The built-site leak check runs in npm run score, because only score may read the holdout. E2e uses PW_CHANNEL=chrome locally. On narrow screens an opened finding scrolls into view.
+2026-11-29: Site review fixes: month-by-month time steps, price history and arithmetic shown, searched invoices shown when nothing was billed, totals open only counted findings, leak check opens the holdout only at its stage and looks for answer field names (finding keys are left out, because the page computes them itself).
+2026-11-29: Logs in the system temp folder are shared by all showcase terminals and one was overwritten; this session now logs to its own scratchpad.

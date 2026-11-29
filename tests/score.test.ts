@@ -7,6 +7,7 @@ import { readFacts, runSchema } from '@/data/run';
 import { runRules, type Finding } from '@/engine/rules';
 import { compare, evaluate, frozenHashes } from '../scripts/lib/score';
 import { hashText } from '../scripts/lib/hash';
+import { leakedStrings } from '../scripts/lib/leak';
 import { expectedProblems, readExpected, readInputs } from '../scripts/lib/sets';
 
 const expected = readExpected('dev');
@@ -129,6 +130,42 @@ describe('stages', () => {
     stage('done');
     expect(evaluate(root).code).toBe(1);
   });
+});
+
+test('the leak check counts answer text in built files', () => {
+  const root = mkdtempSync(join(tmpdir(), 'rld-leak-'));
+  cpSync('data/dev', join(root, 'data/dev'), { recursive: true });
+  mkdirSync(join(root, 'out/chunks'), { recursive: true });
+  writeFileSync(join(root, 'out/chunks/a.js'), readFileSync('data/dev/chats/MIR.md', 'utf8'));
+  expect(leakedStrings(root)).toBe(0);
+  const why = expected.leaks.find((l) => l.why.length >= 20)!.why;
+  writeFileSync(join(root, 'out/chunks/b.js'), why);
+  expect(leakedStrings(root)).toBe(1);
+  writeFileSync(join(root, 'out/chunks/c.js'), '{"amountCentavos":1}');
+  expect(leakedStrings(root)).toBe(2);
+
+  mkdirSync(join(root, 'eval/holdout/chats'), { recursive: true });
+  const hidden = 'a made-up hidden line that is long enough to be checked';
+  writeFileSync(join(root, 'eval/holdout/chats/ZZZ.md'), hidden);
+  writeFileSync(join(root, 'eval/holdout/expected.json'), '{ broken secret');
+  writeFileSync(join(root, 'out/chunks/d.js'), hidden);
+  writeFileSync(join(root, 'eval/stage.json'), '{"stage":"dev"}');
+  expect(leakedStrings(root)).toBe(2);
+  writeFileSync(join(root, 'eval/stage.json'), '{"stage":"holdout"}');
+  expect(() => leakedStrings(root)).toThrow(/^the holdout answer file could not be read$/);
+  writeFileSync(join(root, 'eval/holdout/expected.json'), '{"leaks":[],"traps":[]}');
+  expect(leakedStrings(root)).toBe(3);
+  rmSync(root, { recursive: true, force: true });
+});
+
+test('a broken answer file is never quoted in the error', () => {
+  const root = mkdtempSync(join(tmpdir(), 'rld-answers-'));
+  mkdirSync(join(root, 'eval/holdout'), { recursive: true });
+  for (const text of ['{ "secret": tru', '{"setId":"secret"}']) {
+    writeFileSync(join(root, 'eval/holdout/expected.json'), text);
+    expect(() => readExpected('holdout', root)).toThrow(/^holdout expected\.json is missing or does not match the format$/);
+  }
+  rmSync(root, { recursive: true, force: true });
 });
 
 test('composition rules', () => {

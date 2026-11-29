@@ -18,8 +18,8 @@ export type Finding = {
 export type Unchecked = { id: string; clientId: string; subject: string; reason: string };
 export type Result = { findings: Finding[]; unchecked: Unchecked[] };
 
-type Price = { amount: Centavos; sources: Source[]; superseded: Centavos[] };
-type Time = { minutes: number; sources: Source[]; note: string };
+type Price = { amount: Centavos; sources: Source[]; superseded: Centavos[]; chain: Step[] };
+type Time = { minutes: number; sources: Source[]; note: string; working: Step[] };
 type Outcome<T> = { ok: true; value: T } | { ok: false; problem: string };
 
 const NO_RETAINER = 'no retainer terms found';
@@ -30,6 +30,11 @@ const hoursText = (minutes: number) => `${minutes / 60} h`;
 const factSource = (fact: Fact): Source => ({ type: 'fact', id: fact.id });
 const lineSource = (line: InvoiceRow): Source => ({ type: 'invoice', id: line.lineId });
 const timeSources = (rows: TimeRow[]): Source[] => rows.map((r) => ({ type: 'time', id: r.entryId }));
+// The earlier prices are shown only when an increase changed the starting one.
+const priceSteps = (label: string, price: Price): Step[] => [
+  ...(price.chain.length > 1 ? price.chain : []),
+  { label, value: formatPesos(price.amount), sources: price.sources },
+];
 const latestFirst = <T extends { effectiveFrom: string }>(facts: T[], month: string) =>
   facts.filter((f) => f.effectiveFrom.slice(0, 7) <= month)
     .sort((a, b) => b.effectiveFrom.localeCompare(a.effectiveFrom));
@@ -82,7 +87,13 @@ class Terms {
     const same = usable.filter((b) => b.effectiveFrom === base.effectiveFrom);
     if (same.some((b) => b.amount !== base.amount)) return bad(`conflicting prices for ${code}`);
 
-    const price: Price = { amount: base.amount, sources: same.map((b) => factSource(b.fact)), superseded: [] };
+    const started = same.map((b) => factSource(b.fact));
+    const price: Price = {
+      amount: base.amount,
+      sources: [...started],
+      superseded: [],
+      chain: [{ label: `Price from ${base.effectiveFrom}`, value: formatPesos(base.amount), sources: started }],
+    };
     const increases = latestFirst(
       this.facts(clientId, 'increase').filter((f) => f.chargeCode === code && f.effectiveFrom > base.effectiveFrom),
       month,
@@ -97,7 +108,13 @@ class Terms {
       if (this.waived(clientId, 'increase', code, month)) continue;
       price.superseded.push(price.amount);
       price.amount = first.newAmount != null ? toCentavos(first.newAmount) : applyPercent(price.amount, first.percent!);
-      price.sources.push(...group.map(factSource), ...(first.conditional && notice ? [factSource(notice)] : []));
+      const changed = [...group.map(factSource), ...(first.conditional && notice ? [factSource(notice)] : [])];
+      price.sources.push(...changed);
+      price.chain.push({
+        label: first.newAmount != null ? `Changed from ${date}` : `Raised ${first.percent}% from ${date}`,
+        value: formatPesos(price.amount),
+        sources: changed,
+      });
     }
     return ok(price);
   }
@@ -122,13 +139,17 @@ class Terms {
     if (code === 'RET') return this.beyondRetainer(clientId, month, rows, total);
     const caps = this.facts(clientId, 'cap').filter((c) => c.chargeCode === code);
     const cap = caps[0];
-    if (!cap) return ok({ minutes: total, sources: timeSources(rows), note: '' });
+    if (!cap) return ok({ minutes: total, sources: timeSources(rows), note: '', working: [] });
     if (caps.some((c) => c.maxHours !== cap.maxHours)) return bad(`conflicting caps for ${code}`);
     const limit = Math.round(cap.maxHours * 60);
     return ok({
       minutes: Math.min(total, limit),
       sources: [...timeSources(rows), factSource(cap)],
       note: `capped at ${hoursText(limit)}`,
+      working: [
+        { label: 'Billable time logged', value: hoursText(total), sources: timeSources(rows) },
+        { label: 'Most that may be billed in a month', value: hoursText(limit), sources: [factSource(cap)] },
+      ],
     });
   }
 
@@ -138,6 +159,10 @@ class Terms {
     const sources = [...timeSources(rows), factSource(terms.value)];
     let available = Math.round(terms.value.includedHours * 60);
     let note = `${hoursText(total)} logged, ${hoursText(available)} included`;
+    const working: Step[] = [
+      { label: 'Time logged on the retainer', value: hoursText(total), sources: timeSources(rows) },
+      { label: 'Included each month', value: hoursText(available), sources: [factSource(terms.value)] },
+    ];
     if (terms.value.rollover === 'next_month' && month > this.firstMonth) {
       const before = previousMonth(month);
       const prior = this.retainer(clientId, before);
@@ -147,10 +172,14 @@ class Terms {
         const unused = Math.max(0, Math.round(prior.value.includedHours * 60) - sum(priorRows.map((r) => r.minutes)));
         available += unused;
         note += `, ${hoursText(unused)} carried over`;
-        sources.push(factSource(prior.value), ...timeSources(priorRows));
+        working.push({
+          label: `Unused hours carried from ${before}`,
+          value: hoursText(unused),
+          sources: [...timeSources(priorRows), factSource(prior.value)],
+        });
       }
     }
-    return ok({ minutes: Math.max(0, total - available), sources, note });
+    return ok({ minutes: Math.max(0, total - available), sources, note, working });
   }
 }
 
@@ -192,7 +221,7 @@ function findDuplicates(active: InvoiceRow[], terms: Terms, out: Out): Set<strin
         steps: [
           { label: `First billed on ${first.invoiceNo}`, value: formatPesos(first.amount as Centavos), sources: [lineSource(first)] },
           { label: `Same charge on ${line.invoiceNo}`, value: formatPesos(line.amount as Centavos), sources: [lineSource(line)] },
-          ...(time ? [{ label: 'Chargeable time', value: hoursText(time.value.minutes), sources: time.value.sources }] : []),
+          ...(time ? [...time.value.working, { label: 'Chargeable time', value: hoursText(time.value.minutes), sources: time.value.sources }] : []),
         ],
       });
     }
@@ -223,12 +252,23 @@ function checkPrices(lines: InvoiceRow[], terms: Terms, out: Out): void {
       key: `${line.clientId}|${line.lineId}`,
       amount,
       steps: [
-        { label: `Price in effect for ${code}`, value: formatPesos(expected), sources },
+        ...priceSteps(`Price in effect for ${code}`, price.value),
         { label: `Price billed on ${line.invoiceNo}`, value: formatPesos(billed), sources: [lineSource(line)] },
-        { label: whole ? 'Difference' : `Difference × ${hoursText(line.quantityMinutes)}`, value: formatPesos(amount), sources: [lineSource(line)] },
+        {
+          label: `${formatPesos(Math.max(expected, billed) as Centavos)} less ${formatPesos(Math.min(expected, billed) as Centavos)}`
+            + (whole ? '' : `, × ${hoursText(line.quantityMinutes)}`),
+          value: formatPesos(amount),
+          sources: [lineSource(line), ...sources],
+        },
       ],
     });
   }
+}
+
+function searchedLines(lines: InvoiceRow[], clientId: string, month?: string): Source[] {
+  const own = lines.filter((l) => l.clientId === clientId);
+  const inMonth = own.filter((l) => l.serviceMonth === month);
+  return (inMonth.length ? inMonth : own).map(lineSource);
 }
 
 function checkTime(clientId: string, data: Dataset, lines: InvoiceRow[], terms: Terms, out: Out): void {
@@ -255,6 +295,8 @@ function checkTime(clientId: string, data: Dataset, lines: InvoiceRow[], terms: 
     }
     const amount = priceForMinutes(price.value.amount, gap);
     const detail = time.value.note ? ` (${time.value.note})` : '';
+    // With nothing billed, the evidence is the invoices that were searched.
+    const searched = searchedLines(lines, clientId, month);
     out.add({
       kind: retainer ? 'over_retainer' : 'unbilled_hours',
       direction: 'under',
@@ -263,10 +305,15 @@ function checkTime(clientId: string, data: Dataset, lines: InvoiceRow[], terms: 
       key: `${clientId}|${month}|${code}`,
       amount,
       steps: [
-        { label: `${retainer ? 'Time beyond the retainer' : 'Billable time logged'}${detail}`, value: hoursText(time.value.minutes), sources: time.value.sources },
-        { label: 'Time billed', value: hoursText(billed), sources: billed ? billedLines.map(lineSource) : time.value.sources },
-        { label: 'Hourly price', value: formatPesos(price.value.amount), sources: price.value.sources },
-        { label: `Price × ${hoursText(gap)}`, value: formatPesos(amount), sources: price.value.sources },
+        ...time.value.working,
+        { label: `${retainer ? 'Time beyond the retainer' : 'Time that can be billed'}${detail}`, value: hoursText(time.value.minutes), sources: time.value.sources },
+        {
+          label: billed ? 'Time billed' : 'Time billed: no invoice line for it (invoices searched)',
+          value: hoursText(billed),
+          sources: billed ? billedLines.map(lineSource) : searched.length ? searched : time.value.sources,
+        },
+        ...priceSteps('Hourly price', price.value),
+        { label: `${formatPesos(price.value.amount)} × ${hoursText(gap)} not billed`, value: formatPesos(amount), sources: [...time.value.sources, ...price.value.sources] },
       ],
     });
   }
@@ -292,6 +339,7 @@ function checkExtras(clientId: string, data: Dataset, lines: InvoiceRow[], terms
     const billed = sum(billedLines.map((l) => l.amount)) as Centavos;
     if (billed >= approved) continue;
     const amount = (approved - billed) as Centavos;
+    const searched = searchedLines(lines, clientId);
     out.add({
       kind: 'unbilled_extra',
       direction: 'under',
@@ -301,8 +349,16 @@ function checkExtras(clientId: string, data: Dataset, lines: InvoiceRow[], terms
       amount,
       steps: [
         { label: `Approved price of ${job}`, value: formatPesos(approved), sources: [factSource(latest)] },
-        { label: `Billed for ${job}`, value: formatPesos(billed), sources: billed ? billedLines.map(lineSource) : [factSource(latest)] },
-        { label: 'Not found on any invoice', value: formatPesos(amount), sources: [factSource(latest)] },
+        {
+          label: billed ? `Billed for ${job}` : `Billed for ${job}: no invoice line names it (invoices searched)`,
+          value: formatPesos(billed),
+          sources: billed ? billedLines.map(lineSource) : searched.length ? searched : [factSource(latest)],
+        },
+        {
+          label: billed ? 'Approved less billed' : 'Not found on any invoice',
+          value: formatPesos(amount),
+          sources: [factSource(latest), ...billedLines.map(lineSource)],
+        },
       ],
     });
   }

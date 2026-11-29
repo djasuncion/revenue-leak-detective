@@ -34,7 +34,12 @@ export const expectedSchema = z.object({
 export type Expected = z.infer<typeof expectedSchema>;
 
 export function readExpected(id: SetId, root = '.'): Expected {
-  return expectedSchema.parse(JSON.parse(readFileSync(join(root, setDir(id), 'expected.json'), 'utf8')));
+  try {
+    return expectedSchema.parse(JSON.parse(readFileSync(join(root, setDir(id), 'expected.json'), 'utf8')));
+  } catch {
+    // Parser and schema messages can quote the answers, so they are not passed on.
+    throw new Error(`${id} expected.json is missing or does not match the format`);
+  }
 }
 
 /** Composition rules. Messages carry counts and rules only, never contents. */

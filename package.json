@@ -16,7 +16,8 @@
     "score": "node scripts/score.ts",
     "check:data": "node scripts/check-data.ts",
     "extract": "node scripts/extract.ts",
-    "freeze": "node scripts/freeze.ts"
+    "freeze": "node scripts/freeze.ts",
+    "e2e": "playwright test"
   },
   "dependencies": {
     "next": "^16.4.6",
@@ -27,6 +28,8 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
+    "@fontsource/courier-prime": "^5.3.0",
+    "@fontsource/libre-franklin": "^5.3.0",
     "@playwright/test": "^1.65.1",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^24.19.4",
