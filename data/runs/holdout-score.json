@@ -1,0 +1,15 @@
+{
+  "setId": "holdout",
+  "leaks": 15,
+  "found": 14,
+  "unchecked": 0,
+  "amountErrorCentavos": 0,
+  "missedCentavos": 400000,
+  "plantedCentavos": 17745750,
+  "amountError": 0,
+  "pass": true,
+  "factsAccepted": 35,
+  "factsRejected": 0,
+  "missed": 1,
+  "falseAlarms": 1
+}

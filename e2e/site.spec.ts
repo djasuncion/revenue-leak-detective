@@ -38,7 +38,10 @@ test('each total opens the findings behind it', async ({ page }) => {
 
 test('from every finding, every step opens its source in one click', async ({ page }) => {
   for (const id of await ids(page)) {
-    await page.locator(`[data-id="${id}"]`).click();
+    const finding = page.locator(`[data-id="${id}"]`);
+    await finding.click();
+    // The finding view renders with this state, so the steps counted next belong to it.
+    await expect(finding).toHaveAttribute('aria-pressed', 'true');
     const steps = page.getByTestId('step');
     const count = await steps.count();
     expect(count).toBeGreaterThan(0);
@@ -138,6 +141,7 @@ test('replay is labeled, and checks are listed', async ({ page }) => {
   await expect(page.getByText('Client 2 of 5')).toBeVisible();
   await page.getByRole('button', { name: 'Checks' }).click();
   await expect(page.getByRole('heading', { name: 'Facts the code refused' })).toBeVisible();
+  await expect(page.getByTestId('holdout')).toContainText('Found 14 of 15 planted leaks, 1 missed, 1 false alarm.');
 });
 
 test('works when storage is blocked', async ({ page }) => {

@@ -9,5 +9,5 @@
 - [x] 7 Extraction on dev meets the pass marks
 - [x] 8 Site per spec
 - [x] 9 e2e and axe pass; built files hold no answers
-- [ ] 10 Freeze and one holdout run
-- [ ] 11 Report, README, handoff
+- [x] 10 Freeze and one holdout run
+- [x] 11 Report, README, handoff

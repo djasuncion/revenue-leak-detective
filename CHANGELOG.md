@@ -11,3 +11,5 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Next.js static export, `verify` and `score` (stage `setup`).
 - Engine, quote check, dev data, scorer and extraction. Dev extraction scored at stage `dev`.
 - Case-file demo site with sources, marks, replay and checks. End-to-end and axe tests.
+- Freeze and the first hidden-set run: 14 of 15 found, 1 false alarm.
+- Report.

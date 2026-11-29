@@ -22,4 +22,5 @@ One line each, newest last: `YYYY-MM-DD: decision. Why.`
 2026-11-29: Fonts are Libre Franklin and Courier Prime (OFL), from @fontsource dev dependencies, so nothing loads from another host. shadcn's CLI was blocked (EALLOWSCRIPTS), so the UI uses native elements and Tailwind.
 2026-11-29: The built-site leak check runs in npm run score, because only score may read the holdout. E2e uses PW_CHANNEL=chrome locally. On narrow screens an opened finding scrolls into view.
 2026-11-29: Site review fixes: month-by-month time steps, price history and arithmetic shown, searched invoices shown when nothing was billed, totals open only counted findings, leak check opens the holdout only at its stage and looks for answer field names (finding keys are left out, because the page computes them itself).
+2026-11-29: The every-step e2e test now waits for the clicked finding before counting its steps; it had a race.
 2026-11-29: Logs in the system temp folder are shared by all showcase terminals and one was overwritten; this session now logs to its own scratchpad.

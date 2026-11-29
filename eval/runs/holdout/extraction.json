@@ -1,0 +1,989 @@
+{
+ "setId": "holdout",
+ "date": "2026-11-29T08:33:38.673Z",
+ "cliVersion": "2.1.332 (Claude Code)",
+ "model": "claude-opus-5-5",
+ "promptHash": "a0e2971d2031ee4ae4fb9775a5094ca6a19d668c0e6d6a32d8ece1742628b414",
+ "inputHashes": {
+  "chats/BRQ.md": "c6601ebcfa3b09e7051ce804e7d1b762324fdae83fab18872aaa2a927d961255",
+  "chats/OSK.md": "26613d509c0fcd0217a6a7845db3eb133a003d3dada59d439faf667f90bc7a22",
+  "chats/PLV.md": "73eedfa6e82cf2ab23d982f122baa9d21211787da024b66f638036273e73d6df",
+  "chats/TMN.md": "3bc0c25848c69b57421f83ec1331e8a07bb612a76daa7e43c024ecb4011bf90c",
+  "chats/VEY.md": "ff2807f88a84c381275159b90bf61c882c2b1f625dfecc6a08d185d6e3d63c85",
+  "contracts/BRQ-a1.md": "f04c0f75a1e883d23c5aa930523a603897e25013c0b6625891d4624fb6e72258",
+  "contracts/BRQ-a2.md": "1370ec09e4096cbf66da5a31a1fc815de7c241c0c207311b8301bfbcad8d25bb",
+  "contracts/BRQ.md": "57c3baeb3f11eff8753a026ca1e6af27db975d7b164fd640160a90304a91fc6b",
+  "contracts/OSK-a1.md": "de89ac63e4bcab56e1eff8e547005869a48a013f111ab1e305f2b87ea153176d",
+  "contracts/OSK.md": "163c23f4401cd498bca001d8f15e2c8b2964eb35b34bb11d253326985d095e90",
+  "contracts/PLV-a1.md": "c8cc838844f9d588f6b58510f73802f592f3029536ed075c1a75a293c20872a1",
+  "contracts/PLV.md": "8380bc6095e52cdc835876dfa3b048e32b9324e1c3d08a752e9e676d9243d13c",
+  "contracts/TMN-a1.md": "dbe7553385b4acef64e554f9c1294b3bb3ed02cb20b80e97559436a96221a17e",
+  "contracts/TMN.md": "13cf1ee973357661d8e0872a9455c74d26b61b0daa7bb92a032b246c9ab80d8b",
+  "contracts/VEY.md": "2640b89f2b986f31381793e4021e48adab927e57debd7acc6f2ceff4f5e5cd74"
+ },
+ "calls": [
+  {
+   "clientId": "BRQ",
+   "facts": [
+    {
+     "type": "retainer",
+     "chargeCode": "RET",
+     "jobCode": null,
+     "amount": null,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": 64000,
+     "includedHours": 40,
+     "overageRate": 1850,
+     "rollover": "next_month",
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-01-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/BRQ.md",
+       "quote": "Starting 1 January 2026 the Client pays a monthly fee of PHP 64,000 (code RET), which includes 40 hours of work each month. Time past the hours available is charged under code OVER at PHP 1,850 per hour. Included hours left unused in a month may be used in the next month only, after which they expire."
+      }
+     ]
+    },
+    {
+     "type": "rate",
+     "chargeCode": "DESIGN",
+     "jobCode": null,
+     "amount": 1650,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-01-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/BRQ.md",
+       "quote": "The following hourly rates apply from 1 January 2026"
+      },
+      {
+       "file": "contracts/BRQ.md",
+       "quote": "Design work, code DESIGN: PHP 1,650 per hour"
+      }
+     ]
+    },
+    {
+     "type": "rate",
+     "chargeCode": "COPY",
+     "jobCode": null,
+     "amount": 1300,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-01-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/BRQ.md",
+       "quote": "The following hourly rates apply from 1 January 2026"
+      },
+      {
+       "file": "contracts/BRQ.md",
+       "quote": "Copywriting, code COPY: PHP 1,300 per hour"
+      }
+     ]
+    },
+    {
+     "type": "rate",
+     "chargeCode": "RET",
+     "jobCode": null,
+     "amount": 68000,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-08-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/BRQ-a1.md",
+       "quote": "the monthly retainer fee (RET) becomes PHP 68,000 beginning 1 August 2026"
+      }
+     ]
+    },
+    {
+     "type": "extra",
+     "chargeCode": null,
+     "jobCode": "X-BRQ-01",
+     "amount": 26500,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": "approved",
+     "target": null,
+     "effectiveFrom": null,
+     "date": "2026-07-06",
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "chats/BRQ.md",
+       "quote": "[2026-07-06 14:22] Perla Quince (Client): Booklet X-BRQ-01 is a yes from us, PHP 26,500 as you quoted on the phone."
+      }
+     ]
+    },
+    {
+     "type": "extra",
+     "chargeCode": null,
+     "jobCode": "X-BRQ-02",
+     "amount": 14000,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": "approved",
+     "target": null,
+     "effectiveFrom": null,
+     "date": "2026-07-06",
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "chats/BRQ.md",
+       "quote": "[2026-07-06 14:25] Perla Quince (Client): Also fine with X-BRQ-02, PHP 14,000"
+      }
+     ]
+    },
+    {
+     "type": "extra",
+     "chargeCode": null,
+     "jobCode": "X-BRQ-03",
+     "amount": 8500,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": "approved",
+     "target": null,
+     "effectiveFrom": null,
+     "date": "2026-07-10",
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "chats/BRQ.md",
+       "quote": "[2026-07-10 14:06] Perla Quince (Client): The store map page, X-BRQ-03, at PHP 8,500 is good for us."
+      }
+     ]
+    },
+    {
+     "type": "extra",
+     "chargeCode": null,
+     "jobCode": "X-BRQ-02",
+     "amount": null,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": "cancelled",
+     "target": null,
+     "effectiveFrom": null,
+     "date": "2026-07-20",
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "chats/BRQ.md",
+       "quote": "[2026-07-20 08:55] Perla Quince (Client): Head office found a printer that gives the cards away. We do not need X-BRQ-02 any more, please drop it."
+      }
+     ]
+    },
+    {
+     "type": "extra",
+     "chargeCode": null,
+     "jobCode": "X-BRQ-03",
+     "amount": null,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": "included",
+     "target": null,
+     "effectiveFrom": null,
+     "date": "2026-07-22",
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/BRQ-a2.md",
+       "quote": "on 22 July 2026 that job X-BRQ-03 (store locator page) forms part of the retainer and carries no separate price"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "clientId": "OSK",
+   "facts": [
+    {
+     "type": "rate",
+     "chargeCode": "DEV",
+     "jobCode": null,
+     "amount": 2100,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-03-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/OSK.md",
+       "quote": "code DEV at PHP 2,100 per hour from 1 March 2026"
+      }
+     ]
+    },
+    {
+     "type": "rate",
+     "chargeCode": "QA",
+     "jobCode": null,
+     "amount": 1250,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-03-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/OSK.md",
+       "quote": "code QA at PHP 1,250 per hour from 1 March 2026"
+      }
+     ]
+    },
+    {
+     "type": "rate",
+     "chargeCode": "PM",
+     "jobCode": null,
+     "amount": 1500,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-03-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/OSK.md",
+       "quote": "code PM at PHP 1,500 per hour from 1 March 2026"
+      }
+     ]
+    },
+    {
+     "type": "cap",
+     "chargeCode": "QA",
+     "jobCode": null,
+     "amount": null,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": 30,
+     "status": null,
+     "target": null,
+     "effectiveFrom": null,
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/OSK.md",
+       "quote": "Billing for QA is limited to 30 hours in any calendar month"
+      }
+     ]
+    },
+    {
+     "type": "increase",
+     "chargeCode": "DEV",
+     "jobCode": null,
+     "amount": null,
+     "newAmount": 2250,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": true,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-08-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/OSK-a1.md",
+       "quote": "The DEV rate rises to PHP 2,250 per hour on 1 August 2026, but only if Marrowfen Digital tells the client in the project chat before that day"
+      }
+     ]
+    },
+    {
+     "type": "increase",
+     "chargeCode": "PM",
+     "jobCode": null,
+     "amount": null,
+     "newAmount": null,
+     "percent": 8,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": true,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-09-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/OSK-a1.md",
+       "quote": "The PM rate rises by 8% on 1 September 2026, again only if Marrowfen Digital tells the client in the project chat before that day"
+      }
+     ]
+    },
+    {
+     "type": "notice",
+     "chargeCode": "DEV",
+     "jobCode": null,
+     "amount": null,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-08-01",
+     "date": "2026-07-17",
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "chats/OSK.md",
+       "quote": "[2026-07-17 09:04] Bram Oduya (Agency): Hi Dunstan, per our May paperwork the DEV figure moves to its new level on 1 August 2026"
+      }
+     ]
+    },
+    {
+     "type": "extra",
+     "chargeCode": null,
+     "jobCode": "X-OSK-01",
+     "amount": 38000,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": "approved",
+     "target": null,
+     "effectiveFrom": null,
+     "date": "2026-07-07",
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "chats/OSK.md",
+       "quote": "[2026-07-07 15:56] Dunstan Rowe (Client): Partners met last night. X-OSK-01 for PHP 38,000 is OK, go ahead"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "clientId": "PLV",
+   "facts": [
+    {
+     "type": "retainer",
+     "chargeCode": "RET",
+     "jobCode": null,
+     "amount": null,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": 48000,
+     "includedHours": 24,
+     "overageRate": 2200,
+     "rollover": "none",
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-04-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/PLV.md",
+       "quote": "This section sets the prices that run from 1 April 2026."
+      },
+      {
+       "file": "contracts/PLV.md",
+       "quote": "Monthly retainer, code RET: PHP 48,000, covering 24 hours of support."
+      },
+      {
+       "file": "contracts/PLV.md",
+       "quote": "Support beyond the covered time, code OVER: PHP 2,200 per hour."
+      },
+      {
+       "file": "contracts/PLV.md",
+       "quote": "Unused support time is lost at the end of the month and is never carried forward."
+      }
+     ]
+    },
+    {
+     "type": "rate",
+     "chargeCode": "SEO",
+     "jobCode": null,
+     "amount": 1450,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-04-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/PLV.md",
+       "quote": "Search work, code SEO: PHP 1,450 per hour."
+      },
+      {
+       "file": "contracts/PLV.md",
+       "quote": "This section sets the prices that run from 1 April 2026."
+      }
+     ]
+    },
+    {
+     "type": "rate",
+     "chargeCode": "ANALYTICS",
+     "jobCode": null,
+     "amount": 1700,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-04-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/PLV.md",
+       "quote": "Reporting work, code ANALYTICS: PHP 1,700 per hour."
+      },
+      {
+       "file": "contracts/PLV.md",
+       "quote": "This section sets the prices that run from 1 April 2026."
+      }
+     ]
+    },
+    {
+     "type": "increase",
+     "chargeCode": "OVER",
+     "jobCode": null,
+     "amount": null,
+     "newAmount": null,
+     "percent": 10,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": false,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-07-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/PLV-a1.md",
+       "quote": "From 1 July 2026 the price of support beyond the covered time (OVER) goes up by 10%."
+      }
+     ]
+    },
+    {
+     "type": "extra",
+     "chargeCode": null,
+     "jobCode": "X-PLV-01",
+     "amount": 17250,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": "approved",
+     "target": null,
+     "effectiveFrom": null,
+     "date": "2026-07-14",
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "chats/PLV.md",
+       "quote": "[2026-07-14 13:08] Celine Abarro (Client): Rate sheet redesign X-PLV-01 is approved at PHP 17,250"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "clientId": "TMN",
+   "facts": [
+    {
+     "type": "rate",
+     "chargeCode": "DESIGN",
+     "jobCode": null,
+     "amount": 1800,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-02-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/TMN.md",
+       "quote": "| Designer | DESIGN | PHP 1,800 | 1 February 2026 |"
+      }
+     ]
+    },
+    {
+     "type": "rate",
+     "chargeCode": "ADS",
+     "jobCode": null,
+     "amount": 1350,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-02-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/TMN.md",
+       "quote": "| Advertising specialist | ADS | PHP 1,350 | 1 February 2026 |"
+      }
+     ]
+    },
+    {
+     "type": "rate",
+     "chargeCode": "VIDEO",
+     "jobCode": null,
+     "amount": 2000,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-02-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/TMN.md",
+       "quote": "| Video producer | VIDEO | PHP 2,000 | 1 February 2026 |"
+      }
+     ]
+    },
+    {
+     "type": "increase",
+     "chargeCode": "DESIGN",
+     "jobCode": null,
+     "amount": null,
+     "newAmount": null,
+     "percent": 5,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": false,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-07-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/TMN-a1.md",
+       "quote": "The hourly price of DESIGN goes up by 5% as of 1 July 2026."
+      }
+     ]
+    },
+    {
+     "type": "waiver",
+     "chargeCode": "DESIGN",
+     "jobCode": null,
+     "amount": null,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": "increase",
+     "effectiveFrom": null,
+     "date": null,
+     "fromMonth": "2026-07",
+     "toMonth": "2026-07",
+     "evidence": [
+      {
+       "file": "chats/TMN.md",
+       "quote": "[2026-06-24 15:12] Ilse Marquand (Agency): That is fair, you have been good to us. DESIGN stays where it is through July and the new price begins with August."
+      }
+     ]
+    },
+    {
+     "type": "extra",
+     "chargeCode": null,
+     "jobCode": "X-TMN-01",
+     "amount": 15750,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": "approved",
+     "target": null,
+     "effectiveFrom": null,
+     "date": "2026-07-13",
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "chats/TMN.md",
+       "quote": "[2026-07-13 11:45] Mateo Lindgrove (Client): We like the idea of the welcome folder. X-TMN-01 at PHP 15,750 works, please start."
+      }
+     ]
+    },
+    {
+     "type": "extra",
+     "chargeCode": null,
+     "jobCode": "X-TMN-02",
+     "amount": 9800,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": "approved",
+     "target": null,
+     "effectiveFrom": null,
+     "date": "2026-08-20",
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "chats/TMN.md",
+       "quote": "[2026-08-20 13:25] Mateo Lindgrove (Client): Please go ahead with the spa menu, X-TMN-02, PHP 9,800 as discussed."
+      }
+     ]
+    },
+    {
+     "type": "waiver",
+     "chargeCode": "VIDEO",
+     "jobCode": null,
+     "amount": null,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": "charge",
+     "effectiveFrom": null,
+     "date": null,
+     "fromMonth": "2026-09",
+     "toMonth": "2026-09",
+     "evidence": [
+      {
+       "file": "chats/TMN.md",
+       "quote": "[2026-09-03 10:20] Teodor Valk (Agency): You are right, we set the camera wrong. We will come back and film again, and all September VIDEO time is on us."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "clientId": "VEY",
+   "facts": [
+    {
+     "type": "retainer",
+     "chargeCode": "RET",
+     "jobCode": null,
+     "amount": null,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": 52500,
+     "includedHours": 30,
+     "overageRate": 1950,
+     "rollover": "none",
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-05-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/VEY.md",
+       "quote": "The support retainer (RET) begins on 1 May 2026 at PHP 52,500 a month for up to 30 hours. Additional time is billed as OVER at PHP 1,950 per hour. Hours not used by month end expire and do not roll over."
+      }
+     ]
+    },
+    {
+     "type": "rate",
+     "chargeCode": "INSTRUCT",
+     "jobCode": null,
+     "amount": 1600,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-05-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/VEY.md",
+       "quote": "Instructional design (INSTRUCT) is PHP 1,600 per hour starting 1 May 2026."
+      }
+     ]
+    },
+    {
+     "type": "rate",
+     "chargeCode": "DESIGN",
+     "jobCode": null,
+     "amount": 1750,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-05-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/VEY.md",
+       "quote": "Visual design (DESIGN) is PHP 1,750 per hour starting 1 May 2026."
+      }
+     ]
+    },
+    {
+     "type": "increase",
+     "chargeCode": "INSTRUCT",
+     "jobCode": null,
+     "amount": null,
+     "newAmount": null,
+     "percent": 8,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": false,
+     "maxHours": null,
+     "status": null,
+     "target": null,
+     "effectiveFrom": "2026-09-01",
+     "date": null,
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "contracts/VEY.md",
+       "quote": "The INSTRUCT rate increases by 8% on 1 September 2026. No further message is needed for this to take effect."
+      }
+     ]
+    },
+    {
+     "type": "extra",
+     "chargeCode": null,
+     "jobCode": "X-VEY-01",
+     "amount": 11400,
+     "newAmount": null,
+     "percent": null,
+     "monthlyFee": null,
+     "includedHours": null,
+     "overageRate": null,
+     "rollover": null,
+     "conditional": null,
+     "maxHours": null,
+     "status": "approved",
+     "target": null,
+     "effectiveFrom": null,
+     "date": "2026-07-15",
+     "fromMonth": null,
+     "toMonth": null,
+     "evidence": [
+      {
+       "file": "chats/VEY.md",
+       "quote": "[2026-07-15 10:40] Harriet Solane (Client): Please start on the certificate template, X-VEY-01, PHP 11,400 is within our budget."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -71,7 +71,7 @@ export function Checks({ rejected, unchecked, clientName, holdout }: {
       <h3>Score on a hidden set</h3>
       {holdout ? (
         <p data-testid="holdout">
-          Found {holdout.found} of {holdout.leaks} planted leaks, {holdout.missed} missed, {holdout.falseAlarms} false alarms. Amount error on found
+          Found {holdout.found} of {holdout.leaks} planted leaks, {holdout.missed} missed, {holdout.falseAlarms} false {holdout.falseAlarms === 1 ? 'alarm' : 'alarms'}. Amount error on found
           leaks {(holdout.amountError * 100).toFixed(2)}%, missed amount {pesos(holdout.missedCentavos)}. {holdout.pass ? 'It met its pass marks.' : 'It did not meet its pass marks.'} The
           set was written by an AI model, so real documents may score lower.
         </p>
